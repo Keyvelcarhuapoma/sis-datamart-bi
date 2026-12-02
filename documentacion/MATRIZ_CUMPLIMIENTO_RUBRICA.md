@@ -6,7 +6,7 @@ Corte de evidencia: **1 de diciembre de 2026**. La matriz permite revisar cada e
 |---|---:|---|---|
 | Diagnóstico estratégico | 4 | Informe §§1–5; Excel 01: Ficha institucional, PESTEL, EFE, EFI, Canvas e Ishikawa; Excel 02: FODA y objetivos | Contrastar misión y escala con fuentes institucionales. Seguir problema → causas → estrategias → objetivos. Distinguir valoraciones propuestas de hechos medidos. |
 | Diseño técnico BI | 5 | Informe §§6–10; SQL, paquete SSIS, modelo semántico, catálogo de KPIs y diccionario | Revisar cinco dimensiones, grano, relaciones, transformación, validaciones, conciliación y cálculo manual del 72,7%. Repetir el ensayo aislado. |
-| Dashboard Power BI | 5 | Proyecto PBIP con ocho páginas visibles y una de detalle; capturas reales; prueba DAX | Probar segmentación por año y territorio, selección cruzada, navegación, detalle, comparación y mapa de calor. SQL debe estar disponible. |
+| Dashboard Power BI | 5 | Proyecto PBIP con ocho páginas visibles y una de detalle; evidencia incorporada en los documentos; prueba DAX | Probar segmentación por año y territorio, selección cruzada, navegación, detalle, comparación y mapa de calor. SQL debe estar disponible. |
 | Storytelling y resultados | 3 | Informe §§11–14; presentación; guion; cifras y recomendaciones trazables | Explicar consulta externa, composición por nivel, periodos incompletos, decisiones condicionadas y límites. Evitar afirmaciones de cobertura o rentabilidad sin denominadores. |
 | Informe y sustentación | 3 | Informe Word; tres Excel; manual; presentación; guion de 20 minutos para tres roles | Ensayar tiempos y transiciones, comprobar legibilidad y preparar preguntas. El dominio y la exposición oral los demuestra el equipo. |
 
@@ -28,7 +28,7 @@ Corte de evidencia: **1 de diciembre de 2026**. La matriz permite revisar cada e
 1. Consulta directa de la instalación: 1.040.000 filas de fuente real y 10.348.151 atenciones en extractos parciales 2018, 2019 y 2025; nueve filas sintéticas de 2026 con 113 atenciones.
 2. Conciliación de filas de origen y atenciones para los 19 periodos publicados entre normalizada y dimensional; cero hechos huérfanos y 25 claves foráneas confiables en las tres capas.
 3. Ensayo real con SSIS/DTExec en tres bases aisladas: 30 comprobaciones aprobadas, 14 ejecuciones controladas. Incluye corrección, repetición, rechazo, reversión, altas, cambios, bajas y cola SQL.
-4. Apertura nativa del PBIP y 39 comprobaciones aprobadas contra el motor DAX. Las capturas corresponden al reporte real conectado a SQL.
+4. Apertura nativa del PBIP y 39 comprobaciones aprobadas contra el motor DAX. Las capturas integradas en los documentos corresponden al reporte real conectado a SQL.
 
 ## Límites que deben defenderse
 

@@ -1,4 +1,4 @@
-# Data Mart SIS: integración, análisis y planeamiento
+# Data Mart SIS | Integración, análisis y planeamiento estratégico
 
 Proyecto académico para integrar registros agregados de atenciones del Seguro Integral de Salud, conservar su trazabilidad y analizarlos con Power BI. Incluye tres libros de planeamiento estratégico.
 
@@ -7,16 +7,16 @@ Proyecto académico para integrar registros agregados de atenciones del Seguro I
 Corte de datos: **1 de diciembre de 2026**. Entrega revisada el **2 de diciembre de 2026**: diagnóstico articulado, Canvas e Ishikawa, arquitectura, KPIs, reporte Power BI, informe y sustentación. Consulta la [matriz de cumplimiento](documentacion/MATRIZ_CUMPLIMIENTO_RUBRICA.md) para localizar la evidencia de los cinco criterios. La nota final depende del docente y de la defensa oral.
 
 - [Informe final editable en Word](entrega_final/Informe_Final_DataMart_SIS.docx) con [PDF](entrega_final/Informe_Final_DataMart_SIS.pdf) y [versión de lectura en GitHub](entrega_final/Informe_Final_DataMart_SIS.md).
-- [Presentación final, 21 diapositivas en PDF](entrega_final/Presentacion_Final_DataMart_SIS.pdf). La versión editable se entrega en el espacio de presentación de esta conversación.
+- [Presentación final, 21 diapositivas en PDF](entrega_final/Presentacion_Final_DataMart_SIS.pdf).
 - [Fuentes y separación entre hechos y valoraciones](documentacion/FUENTES_RUBRICA.md).
 - [Guion de 20 minutos para tres integrantes](documentacion/GUION_SUSTENTACION.md).
 - [Catálogo de KPIs y cálculos](documentacion/CATALOGO_KPI.md).
 - [Cambios y verificaciones de esta versión](documentacion/CIERRE_20261201.md).
-- [Capturas reales del reporte](evidencias/20261201/capturas/).
+- [Evidencia de validación SQL y Power BI](evidencias/20261201/).
 
 El archivo `ENTREGA_SHA256.json` registra los bytes y la huella SHA-256 de cada archivo versionado, excluyendo el propio manifiesto. Las huellas corresponden a los contenidos canónicos de Git y a la descarga ZIP; Git puede convertir los saltos de línea al extraer un clon en Windows.
 
-![Arquitectura del proyecto](documentacion/01_arquitectura.png)
+La entrega conserva código, modelos editables, documentos y resultados de validación. No incluye archivos de imagen independientes; los recursos visuales integrados en el informe y la presentación se conservan dentro de esos documentos.
 
 ## Arquitectura
 
@@ -40,7 +40,10 @@ RAW conserva la entrada y auditoría. La capa normalizada organiza las entidades
 | `PowerBI/` | Proyecto PBIP, reporte y modelo semántico |
 | `excel/` | Diagnóstico, formulación estratégica y Balanced Scorecard |
 | `ejemplos/` | Casos sintéticos para demostrar aceptación, corrección y rechazo |
-| `documentacion/` | Manual, diccionario, diagramas, alcance y fuentes |
+| `documentacion/` | Manual, diccionario, arquitectura, alcance y fuentes |
+| `entrega_final/` | Informe en Word y PDF, presentación y versión de lectura del informe |
+| `evidencias/` | Resultados verificables de SQL, SSIS, DAX y Excel |
+| `pruebas/` | Verificación de archivos y ensayos funcionales reproducibles |
 
 ## Requisitos
 

@@ -6,8 +6,8 @@
   },
   {
     "archivo": ".gitignore",
-    "bytes": 379,
-    "sha256": "dd8b7b4ab7f2c2fa356ac72115b6fb7592fbca144615c4a76aa7c356c94cc365"
+    "bytes": 518,
+    "sha256": "20cc2cbca2df1a739d0d3ecc28c8ea5b8c2526bc9fda16874a56850df6e688a2"
   },
   {
     "archivo": "Configurar_Proyecto.ps1",
@@ -901,8 +901,8 @@
   },
   {
     "archivo": "README.md",
-    "bytes": 8749,
-    "sha256": "fe3a70efa94b62c567b03d174720697d0746058a67dd05f2877b5871b37e1ad3"
+    "bytes": 9102,
+    "sha256": "d200d85761da9abde1b7a485c1f9b956914d5309d09aa395501ed952d5da84f7"
   },
   {
     "archivo": "RECONSTRUIR_BD.cmd",
@@ -930,46 +930,6 @@
     "sha256": "2028b44230bde63b9b6e44a1f7e9244a88aabde76cc7fa858d5b781abad32ae6"
   },
   {
-    "archivo": "documentacion/01_arquitectura.png",
-    "bytes": 160422,
-    "sha256": "45ee3b238d9364b4293325d2aeb8289ccec257b917f6aca2f00037b25bfe5d9d"
-  },
-  {
-    "archivo": "documentacion/01_arquitectura.svg",
-    "bytes": 7943,
-    "sha256": "2d717d8642a18011872ba9bab7cba97879b0a226449f2aec8739c08fb643338e"
-  },
-  {
-    "archivo": "documentacion/02_normalizada.png",
-    "bytes": 125633,
-    "sha256": "7fbc885f2d3035764ba410f30bdfa64bdd75d8073138b807cc59680faf0ba197"
-  },
-  {
-    "archivo": "documentacion/02_normalizada.svg",
-    "bytes": 8365,
-    "sha256": "51637319f705a9d5edbcd08d5250b0d9b1f267991ae7083ef43813a3af63a8e8"
-  },
-  {
-    "archivo": "documentacion/03_estrella.png",
-    "bytes": 107783,
-    "sha256": "19f944cdabccc78e84472942cdab0c94d246e483be56c72b23be381dade777ea"
-  },
-  {
-    "archivo": "documentacion/03_estrella.svg",
-    "bytes": 5695,
-    "sha256": "12989567ca6f587872120bbd89643e83539be45bfaeab3f524d9b6de75fba04e"
-  },
-  {
-    "archivo": "documentacion/04_ssis.png",
-    "bytes": 142939,
-    "sha256": "f12a70eb44b80ccc6610008caa35dcc3f0e895067ac112bb9f1e8293f6ad6782"
-  },
-  {
-    "archivo": "documentacion/04_ssis.svg",
-    "bytes": 7024,
-    "sha256": "898f716302c653f3e3747d9e8cb5966165dc41767e40a463500b374491434440"
-  },
-  {
     "archivo": "documentacion/ALCANCE_Y_FUENTES.md",
     "bytes": 2203,
     "sha256": "cfb86f11b0b0c44bf01cff73e545690b97ad4f61902f9aaa3bfd3fb6bff9651f"
@@ -986,13 +946,13 @@
   },
   {
     "archivo": "documentacion/CIERRE_20261201.md",
-    "bytes": 3093,
-    "sha256": "7bb856cf415f1d767a71d4fa59ce94b2e184054d77528b3fbcef5c16d14485e1"
+    "bytes": 3577,
+    "sha256": "64d7abb1fb9586b81e7d3abcc1a5f769f3ccfde1958ebe814a74916577088632"
   },
   {
     "archivo": "documentacion/DIAGRAMA_COMPLETO.html",
-    "bytes": 2185,
-    "sha256": "81afb1752d093bd17ef32f99771f65bf9f12019ae22d7df55c71277c582e9354"
+    "bytes": 6179,
+    "sha256": "a28855be55dbdb35f1980635ad2f17d472c8ace6237eefcccd2d763fa2b16220"
   },
   {
     "archivo": "documentacion/DICCIONARIO_DATOS.json",
@@ -1001,8 +961,8 @@
   },
   {
     "archivo": "documentacion/FUENTES_RUBRICA.md",
-    "bytes": 3898,
-    "sha256": "74ca24d0c51b5fde29946edd6dbabcf069e3f01418a2540a8a25027140367b8e"
+    "bytes": 4020,
+    "sha256": "3c0d48d6c10eaf91bfb05dc16525a96b22c8eed5a8882a7f576cc3e5e549ddfe"
   },
   {
     "archivo": "documentacion/GUION_SUSTENTACION.md",
@@ -1016,33 +976,8 @@
   },
   {
     "archivo": "documentacion/MATRIZ_CUMPLIMIENTO_RUBRICA.md",
-    "bytes": 4332,
-    "sha256": "8ed227c9b7ef7bda11e9902c902fbc32dcc9a78f5f43a08c37011f4bff8b0dd2"
-  },
-  {
-    "archivo": "documentacion/figuras/canvas_publico.png",
-    "bytes": 140362,
-    "sha256": "fa5a3535282a9252ea4875882242c5d7a908f6761db62fe4151cb7050db3811a"
-  },
-  {
-    "archivo": "documentacion/figuras/canvas_publico.svg",
-    "bytes": 5886,
-    "sha256": "dbbd0ddcf4d908c2b31f75f4ab9f7cbd661ed3938ea7c2bb6a22ee5deab78a62"
-  },
-  {
-    "archivo": "documentacion/figuras/ishikawa.png",
-    "bytes": 72193,
-    "sha256": "b4e77e03ef2463ed81bd533c81551384ce9be0b9f09c81b6bb1fa2e5ffa23ce8"
-  },
-  {
-    "archivo": "documentacion/figuras/ishikawa.svg",
-    "bytes": 4395,
-    "sha256": "fe340ab35590083af909fe8fae1816a0c1b3dc6fc9fdb5dd208636dd87c92c5f"
-  },
-  {
-    "archivo": "documentacion/figuras/logo_sis.png",
-    "bytes": 11034,
-    "sha256": "a63992734b410770de9d688895240a947ac414b347efa4e07bdde4179732c48a"
+    "bytes": 4385,
+    "sha256": "612dfcb69437fe9c7689e8e8855ff4cde58a08f71ca4fc1e4fccb7ef1a0259b8"
   },
   {
     "archivo": "ejemplos/01_nuevo_2026_UTF8.csv",
@@ -1106,8 +1041,8 @@
   },
   {
     "archivo": "entrega_final/Informe_Final_DataMart_SIS.md",
-    "bytes": 34583,
-    "sha256": "a83ea8b1f57ce873c4f4f26aec6138e582fe98f54412a789cf3ba5a9f60598b2"
+    "bytes": 35463,
+    "sha256": "898b8936cd02201269a2047b22223ef8f50e05c1957f6328d433d4db747639b5"
   },
   {
     "archivo": "entrega_final/Informe_Final_DataMart_SIS.pdf",
@@ -1118,16 +1053,6 @@
     "archivo": "entrega_final/Presentacion_Final_DataMart_SIS.pdf",
     "bytes": 1298961,
     "sha256": "e7445b3ce8a5005f07d8d6167d029d808d611fdf1f33f02935538632f18e833a"
-  },
-  {
-    "archivo": "evidencias/20261201/capturas/01_resumen.png",
-    "bytes": 125612,
-    "sha256": "40d479df8e430793136478739041a78cc3a284d1ce60dc2ec7ebfdfdb65a9f2c"
-  },
-  {
-    "archivo": "evidencias/20261201/capturas/07_calor.png",
-    "bytes": 130102,
-    "sha256": "3961be1d62e809f19d856ee43864988d7ef5b551f5eb476957307f6ead7271ac"
   },
   {
     "archivo": "evidencias/20261201/consulta_sql.json",

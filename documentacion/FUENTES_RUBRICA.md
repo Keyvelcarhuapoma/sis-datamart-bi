@@ -19,7 +19,7 @@ Corte de SQL y ensayos ELT/DAX: **01/12/2026**. Revisión de los archivos Office
 - [Ensayo SSIS](../evidencias/20261201/elt/resultado_pruebas.json): 30 aserciones aprobadas en tres bases aisladas con datos sintéticos.
 - [Consulta DAX](../evidencias/20261201/powerbi_dax.json): 39 comprobaciones contra el motor de Power BI Desktop, comparadas con SQL.
 - [Excel nativo](../evidencias/20261201/excel_nativo.json): apertura y cálculo sin errores de fórmula; selector de años 2018, 2019 y 2025 contrastado.
-- [Capturas reales](../evidencias/20261201/capturas/): resumen y mapa de calor conectados a la instalación local.
+- [Modelo Power BI](../PowerBI/SIS_Final_3BD.pbip): resumen y mapa de calor editables. Las capturas incorporadas en el informe y la presentación se conservan en esos documentos; no se distribuyen como archivos de imagen independientes.
 
 ## Qué proviene de cada fuente
 

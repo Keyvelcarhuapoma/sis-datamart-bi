@@ -81,7 +81,19 @@ En la valoración propuesta, EFE = 73/37 = 1,97297 y EFI = 101/44 = 2,29545. No 
 
 Se adapta el Canvas al servicio público: la propuesta de valor consiste en información confiable y oportuna. Los segmentos son usuarios de información. La estructura de costos identifica componentes, mientras que el bloque de resultados expresa valor público y capacidad analítica.
 
-![Figura 1. Canvas de nueve bloques del servicio académico. Diseño propio, 01/12/2026.](../documentacion/figuras/canvas_publico.png)
+| Bloque | Aplicación al servicio SIS |
+|---|---|
+| Socios clave | Publicador SIS; responsables funcionales y TI propuestos. |
+| Actividades clave | Recibir, validar, normalizar, conciliar, publicar y documentar. |
+| Recursos clave | Fuentes, diccionario, infraestructura y herramientas de integración y BI. |
+| Propuesta de valor | Información trazable, cifras conciliadas y alcance explícito. |
+| Relación con usuarios | Definiciones visibles, formación y revisión de incidencias. |
+| Canales | Power BI Desktop, repositorio y manual. |
+| Segmentos de usuarios | Analistas, gestores y evaluadores del proyecto. |
+| Estructura de costos | Equipos, licencias, soporte, almacenamiento y capacitación; sin montos inventados. |
+| Resultados de valor | Capacidad de análisis y control de publicación; utilidad pendiente de medir con usuarios. |
+
+El diseño visual de nueve bloques se conserva en el informe Word y la presentación. El libro 01 mantiene su detalle editable.
 
 ### Conexión con el problema
 
@@ -95,7 +107,7 @@ Se propone observar tiempo para preparar un reporte, porcentaje de ejecuciones c
 
 ## 4. Ishikawa y evidencia causal
 
-![Figura 2. Diagrama de espina de pescado. Ramas construidas a partir de datos, código e incidencias.](../documentacion/figuras/ishikawa.png)
+El diagrama de espina de pescado se conserva dentro del informe Word y de la presentación. Sus ramas se describen y vinculan con la evidencia en esta sección y en el libro 01.
 
 El efecto se formula como un riesgo de interpretación y consistencia de información. Las ramas de datos y método se sustentan en meses y tamaños de extracto distintos. La rama de medición se relaciona con metas heredadas sin fuente de aprobación. La rama tecnológica recoge el incidente histórico de capacidad del log.
 
