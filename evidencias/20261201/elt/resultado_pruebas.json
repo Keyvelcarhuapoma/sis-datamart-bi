@@ -1,0 +1,223 @@
+{
+  "inicio_utc": "2026-12-01T19:05:01.4334366Z",
+  "fin_utc": "2026-12-01T19:06:31.0110825Z",
+  "entorno": "SQL Server y DTExec locales, bases aisladas con datos sinteticos",
+  "bases": [
+    "SIS_QA_a23bd929_NORMALIZADA",
+    "SIS_QA_a23bd929_DIMENSIONAL",
+    "SIS_QA_a23bd929_RAW"
+  ],
+  "aserciones": [
+    {
+      "caso": "01_alta_snapshot_ejecucion",
+      "esperado": 0,
+      "obtenido": 0,
+      "cumple": true,
+      "detalle": "DTExec y conciliacion confirmados por el ejecutor."
+    },
+    {
+      "caso": "snapshot_5",
+      "esperado": 5,
+      "obtenido": 5,
+      "cumple": true,
+      "detalle": "Una fila sintetica de cinco atenciones."
+    },
+    {
+      "caso": "02_correccion_ejecucion",
+      "esperado": 0,
+      "obtenido": 0,
+      "cumple": true,
+      "detalle": "DTExec y conciliacion confirmados por el ejecutor."
+    },
+    {
+      "caso": "reemplazo_9",
+      "esperado": 9,
+      "obtenido": 9,
+      "cumple": true,
+      "detalle": "El mismo mes se reemplaza; no se suma 5+9."
+    },
+    {
+      "caso": "03_idempotencia_ejecucion",
+      "esperado": 0,
+      "obtenido": 0,
+      "cumple": true,
+      "detalle": "DTExec y conciliacion confirmados por el ejecutor."
+    },
+    {
+      "caso": "repeticion_9",
+      "esperado": 9,
+      "obtenido": 9,
+      "cumple": true,
+      "detalle": "Repetir el snapshot no duplica atenciones."
+    },
+    {
+      "caso": "04_aportes_ejecucion",
+      "esperado": 0,
+      "obtenido": 0,
+      "cumple": true,
+      "detalle": "DTExec y conciliacion confirmados por el ejecutor."
+    },
+    {
+      "caso": "aportes_19",
+      "esperado": 19,
+      "obtenido": 19,
+      "cumple": true,
+      "detalle": "Dos aportes legitimos de 5 se agregan a 10, ademas de enero 9."
+    },
+    {
+      "caso": "05_nulo_rechazo",
+      "esperado": true,
+      "obtenido": true,
+      "cumple": true,
+      "detalle": "El ejecutor debe devolver error y conservar la publicacion previa."
+    },
+    {
+      "caso": "05_nulo_sin_publicacion",
+      "esperado": 19,
+      "obtenido": 19,
+      "cumple": true,
+      "detalle": "El dato invalido no altera el Data Mart."
+    },
+    {
+      "caso": "06_anio_rechazo",
+      "esperado": true,
+      "obtenido": true,
+      "cumple": true,
+      "detalle": "El ejecutor debe devolver error y conservar la publicacion previa."
+    },
+    {
+      "caso": "06_anio_sin_publicacion",
+      "esperado": 19,
+      "obtenido": 19,
+      "cumple": true,
+      "detalle": "El dato invalido no altera el Data Mart."
+    },
+    {
+      "caso": "07_largo_rechazo",
+      "esperado": true,
+      "obtenido": true,
+      "cumple": true,
+      "detalle": "El ejecutor debe devolver error y conservar la publicacion previa."
+    },
+    {
+      "caso": "07_largo_sin_publicacion",
+      "esperado": 19,
+      "obtenido": 19,
+      "cumple": true,
+      "detalle": "El dato invalido no altera el Data Mart."
+    },
+    {
+      "caso": "08_encoding_rechazo",
+      "esperado": true,
+      "obtenido": true,
+      "cumple": true,
+      "detalle": "El ejecutor debe devolver error y conservar la publicacion previa."
+    },
+    {
+      "caso": "08_encoding_sin_publicacion",
+      "esperado": 19,
+      "obtenido": 19,
+      "cumple": true,
+      "detalle": "El dato invalido no altera el Data Mart."
+    },
+    {
+      "caso": "09_rollback_rechazo",
+      "esperado": true,
+      "obtenido": true,
+      "cumple": true,
+      "detalle": "El ejecutor debe devolver error y conservar la publicacion previa."
+    },
+    {
+      "caso": "rollback_conserva_19",
+      "esperado": 19,
+      "obtenido": 19,
+      "cumple": true,
+      "detalle": "El fallo simulado revierte la correccion de enero."
+    },
+    {
+      "caso": "10_incremental_alta_ejecucion",
+      "esperado": 0,
+      "obtenido": 0,
+      "cumple": true,
+      "detalle": "DTExec y conciliacion confirmados por el ejecutor."
+    },
+    {
+      "caso": "incremental_32",
+      "esperado": 32,
+      "obtenido": 32,
+      "cumple": true,
+      "detalle": "Registro recibido mediante raw.InsertarRegistroOrigen."
+    },
+    {
+      "caso": "11_incremental_cambio_ejecucion",
+      "esperado": 0,
+      "obtenido": 0,
+      "cumple": true,
+      "detalle": "DTExec y conciliacion confirmados por el ejecutor."
+    },
+    {
+      "caso": "incremental_36",
+      "esperado": 36,
+      "obtenido": 36,
+      "cumple": true,
+      "detalle": "La version 2 sustituye 13 por 17."
+    },
+    {
+      "caso": "version_repetida_rechazada",
+      "esperado": true,
+      "obtenido": true,
+      "cumple": true,
+      "detalle": "La ruta directa exige version estrictamente mayor."
+    },
+    {
+      "caso": "12_incremental_baja_ejecucion",
+      "esperado": 0,
+      "obtenido": 0,
+      "cumple": true,
+      "detalle": "DTExec y conciliacion confirmados por el ejecutor."
+    },
+    {
+      "caso": "baja_19",
+      "esperado": 19,
+      "obtenido": 19,
+      "cumple": true,
+      "detalle": "La baja retira el aporte SQL y conserva los snapshots."
+    },
+    {
+      "caso": "13_cola_eventos_ejecucion",
+      "esperado": 0,
+      "obtenido": 0,
+      "cumple": true,
+      "detalle": "DTExec y conciliacion confirmados por el ejecutor."
+    },
+    {
+      "caso": "cola_26",
+      "esperado": 26,
+      "obtenido": 26,
+      "cumple": true,
+      "detalle": "La ruta raw.RecibirCambio tambien se publica."
+    },
+    {
+      "caso": "14_sin_pendientes_ejecucion",
+      "esperado": 0,
+      "obtenido": 0,
+      "cumple": true,
+      "detalle": "DTExec y conciliacion confirmados por el ejecutor."
+    },
+    {
+      "caso": "sin_pendientes_26",
+      "esperado": 26,
+      "obtenido": 26,
+      "cumple": true,
+      "detalle": "Una segunda publicacion no altera el total."
+    },
+    {
+      "caso": "conciliacion_final",
+      "esperado": 26,
+      "obtenido": 26,
+      "cumple": true,
+      "detalle": "Normalizada y dimensional concilian."
+    }
+  ],
+  "completado": true
+}

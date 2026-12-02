@@ -101,7 +101,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Brecha frente a referencia 70%'"
+                  "Value": "'Atenciones con ubigeo no válido'"
                 }
               }
             },
@@ -166,7 +166,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Brecha frente a referencia 70%'"
+                  "Value": "'Atenciones con ubigeo no válido'"
                 }
               }
             }
@@ -186,11 +186,11 @@
                       "Entity": "Fact_Atenciones"
                     }
                   },
-                  "Property": "Brecha regiones pp"
+                  "Property": "% Ubigeo no valido"
                 }
               },
-              "queryRef": "Fact_Atenciones.Brecha regiones pp",
-              "nativeQueryRef": "Brecha regiones pp"
+              "queryRef": "Fact_Atenciones.% Ubigeo no valido",
+              "nativeQueryRef": "% Ubigeo no valido"
             }
           ]
         }
@@ -221,14 +221,14 @@
             "labelDisplayUnits": {
               "expr": {
                 "Literal": {
-                  "Value": "0D"
+                  "Value": "1D"
                 }
               }
             },
             "labelPrecision": {
               "expr": {
                 "Literal": {
-                  "Value": "1D"
+                  "Value": "2D"
                 }
               }
             },
@@ -236,6 +236,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'Segoe UI Semibold'"
+                }
+              }
+            },
+            "displayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
                 }
               }
             }

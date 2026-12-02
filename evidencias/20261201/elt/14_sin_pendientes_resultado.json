@@ -1,0 +1,9 @@
+﻿{
+    "codigo_salida":  0,
+    "estado":  "SIN_PENDIENTES",
+    "id_lote":  null,
+    "filas_dm":  null,
+    "atenciones_dm":  null,
+    "mensaje":  "No existen eventos SQL pendientes.",
+    "eventos_pendientes":  0
+}

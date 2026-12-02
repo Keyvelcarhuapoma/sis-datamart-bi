@@ -1,13 +1,918 @@
 [
   {
     "archivo": ".gitattributes",
-    "bytes": 169,
-    "sha256": "7d9298dd1d4c0897e08ee392b7a103be8f079bc07044f881cd9b914121606430"
+    "bytes": 196,
+    "sha256": "469e066159f7f85600922296a1c50dfadccde3b74c8a8be07b2dbf46ecb0ebb4"
   },
   {
     "archivo": ".gitignore",
     "bytes": 379,
     "sha256": "dd8b7b4ab7f2c2fa356ac72115b6fb7592fbca144615c4a76aa7c356c94cc365"
+  },
+  {
+    "archivo": "Configurar_Proyecto.ps1",
+    "bytes": 628,
+    "sha256": "b6ca9e6230c0c41026efab5b354761a42f82ec2fa4f9c690f4f6605ac613f03d"
+  },
+  {
+    "archivo": "INICIAR.cmd",
+    "bytes": 61,
+    "sha256": "98250e2980a254f5f39b51c0bf37ffb63af02e662e62174d0c3cf69d61d58922"
+  },
+  {
+    "archivo": "Inicializar.ps1",
+    "bytes": 2109,
+    "sha256": "e3c06a0c68b7daef1ca0b35573fca0eb61229c6c464edc8c5e4e743415f7da32"
+  },
+  {
+    "archivo": "Iniciar.ps1",
+    "bytes": 689,
+    "sha256": "a2d0f822b0582b002ea5f06c910a601cc4be1396b97d003807edd988b2e2f5f1"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/StaticResources/RegisteredResources/Peru_departamentos.json",
+    "bytes": 306775,
+    "sha256": "293ca29054315b8fee3786388655139649868addd4de6d68d6e27b0f4a717ddd"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/StaticResources/RegisteredResources/SIS_Empresarial.json",
+    "bytes": 547,
+    "sha256": "c984ace1dfc88d0b9043873f816df683a1414aac28c0e7d5571ef82da32e0c40"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/StaticResources/SharedResources/BaseThemes/Fluent2-CY26SU08.json",
+    "bytes": 95082,
+    "sha256": "e16d66ffdbbe1876bc243251e52c454d97c0cf230afdb18c04b10b60a9390e84"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition.pbir",
+    "bytes": 234,
+    "sha256": "eeea6deb101f69ae2dd8721d10c97112f9d8d3f7a8aacd088b60eca66e81813e"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/07ca10d3e202612010001/page.json",
+    "bytes": 2881,
+    "sha256": "c5c323986a3099b53a851baf4fae2d2b6f1afa000a9ad1470c8a24bef603d1b9"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/07ca10d3e202612010001/visuals/079dbdb1579f4ceeb75c/visual.json",
+    "bytes": 1872,
+    "sha256": "4fad28c46141ecf2d1fb004ac5fee282bb787aa94295fe8a3a74cb5b65f65ab6"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/07ca10d3e202612010001/visuals/07d66447a39e44a5ae47/visual.json",
+    "bytes": 6747,
+    "sha256": "136b12d98b399b6d64d087f5ecb839ee1c70e6deaaea9716ed3d12b141876ab5"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/07ca10d3e202612010001/visuals/07footercolor000001/visual.json",
+    "bytes": 2202,
+    "sha256": "bc5955b3d702c7ecce0c309283c201f416fac858d4ce49f4539d21e7f37d50aa"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/07ca10d3e202612010001/visuals/07headcalormensual01/visual.json",
+    "bytes": 2143,
+    "sha256": "bdcf6d2bea475ece335d4cfa4ea885ad705b11a5bd44bad076df91652aad88f1"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/07ca10d3e202612010001/visuals/07legendacolor00001/visual.json",
+    "bytes": 2233,
+    "sha256": "49cc8924f47a7f909ff7d7c6929ee6eb52e298a49cb5445a07fbd683e9f6665d"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/07ca10d3e202612010001/visuals/07subcalormensual001/visual.json",
+    "bytes": 2221,
+    "sha256": "bdd7dff57b3e2ec40bdd3038ba148508f1755eab2a39025a77ab028d1a9aaabd"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/07ca10d3e202612010001/visuals/07tableheatmap000001/visual.json",
+    "bytes": 27294,
+    "sha256": "8d2b3336a37b2d840fdddf6601223bd8313ce68041dadfd0c98fbef417f7c839"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/page.json",
+    "bytes": 2877,
+    "sha256": "68df3539fb7b0dd2fcdf401e35d13f714434d99486807177fb767de8222e2ed4"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/1a7417a5261b4d08b044/visual.json",
+    "bytes": 9886,
+    "sha256": "9c02669fbef5f7c81772e7043e1efc8ee99d3a7489ba59164e38f8ea852dddab"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/2f478ead3e1f4bd1a272/visual.json",
+    "bytes": 6951,
+    "sha256": "0e9ad7f8c5f8d387516d77daa6273484d56cf0356078da5a606b4d11f5b80448"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/4d762ee877e048e495c0/visual.json",
+    "bytes": 10378,
+    "sha256": "7374acd98c0936a654f4699447da928f279fc48611a80222a237e7a5faa03059"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/57a4dd28d64744488b6e/visual.json",
+    "bytes": 2139,
+    "sha256": "dcbcb3722f59a6d2bdcbc2b4fd5c2c1e6a98ebea59800e69ed1ba4272fed160d"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/807b288c2a33487e9c07/visual.json",
+    "bytes": 2143,
+    "sha256": "e5fe179397db110666cef8ef85600082175c65d4034c390b822c05feb294aa85"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/9632c4d865f1447282a3/visual.json",
+    "bytes": 6962,
+    "sha256": "75d4943c2a7d24c6814f7af41e00497513e36338220294e86d91015a028febe2"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/a396a2f19e9e4c889ef2/visual.json",
+    "bytes": 2219,
+    "sha256": "d142a1155f005de1f5a57c10ed23caaf8fb83fdef4115a79af3a475e137ed213"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/aca4cf6e4e5d4048b5c5/visual.json",
+    "bytes": 6954,
+    "sha256": "5dcf1236e07c74f885c82ca8c2189c7a6bf13611c6ebb8e3c447530e135c9afe"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/ae08049aabd14a52b286/visual.json",
+    "bytes": 2196,
+    "sha256": "137d6aea25e022feb952dc9830ec25493492812acfabbd0d712c088450a5cfcb"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/b38a50bb88314db2889f/visual.json",
+    "bytes": 6942,
+    "sha256": "be2f3d4f77ba4acc0702f005bd582a05bdff519380ce824cdffab59455f0b837"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/b8081be94a7c4bbcacf4/visual.json",
+    "bytes": 6939,
+    "sha256": "b6c24672c7f52b08e1f2722478fa8223c1c499b5c2322b70a1425511c0c797bc"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/be28c29166ba4f2c8a96/visual.json",
+    "bytes": 5519,
+    "sha256": "c3469fecec6f39c76a290f57e166756dcdb56c4569d89ac6dd8fb5d5c600a417"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/c3466f079e5e477ea336/visual.json",
+    "bytes": 4529,
+    "sha256": "0e2f9e909700a5777763fbdf346abc98d01bcdba265f33677334a9b569817f21"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/d32b36326b6e4cb9ba4b/visual.json",
+    "bytes": 6938,
+    "sha256": "2fb8a0e36d5b831205a25f3159763a9999e77010736793dd84ca920ca75c11f6"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/d4a4c86545124a2b878c/visual.json",
+    "bytes": 1872,
+    "sha256": "9d06a8c0c15a0ca143d9e35ec9d0eac105d85f54f98ae1dc8705627e28fa4feb"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/d4be6ec386944663ac16/visual.json",
+    "bytes": 2266,
+    "sha256": "5d1c9afc98c3ffd04797ebdf6247ace830ae05a2d4e9264420c34812ad29c9cc"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/e295d630725a46368637/visual.json",
+    "bytes": 5497,
+    "sha256": "143e6d1acace55d78b7891fcf72980066c6b582f4f5ec736a3645a66986e72a6"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/e49607b175df4f628c42/visual.json",
+    "bytes": 6806,
+    "sha256": "120b61879171c792a9068e7bdab6530f4134345d73754effa0acfe2b1e490fac"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/eb1a9d629d654020bb80/visual.json",
+    "bytes": 6879,
+    "sha256": "390f27544100b79b36ac7cead36b160f72444923c487436837da18b2a300dea5"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/ff2a2ac587e743fc9c2b/visual.json",
+    "bytes": 2195,
+    "sha256": "78ac136db5e4cbc8010836241f6d4b4dd48bcca47697b15bb393864c870c9828"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/page.json",
+    "bytes": 2879,
+    "sha256": "04a123554bd8549d1761c1aa0bb652c3c857d8e1a01c798a9c4a235f7e8605eb"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/13b148e6fba348dcbd15/visual.json",
+    "bytes": 11090,
+    "sha256": "a94abfb133084267d82434bd1f1b7f92cbd568abdabfb3e00014c50f0d4675ab"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/1a5088b32e2d4b259a18/visual.json",
+    "bytes": 5708,
+    "sha256": "b7614f3e95ec4778ca75ba562afe3b480a8de6b846aed96bb559f7e03c09d32a"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/2fb8664a11e2497fad15/visual.json",
+    "bytes": 5740,
+    "sha256": "e79052dc489bc5d5f0d7ddc033b2db2b6d2a35000a980f7bc03ac27c5ca6225f"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/34bacae4f78743d89743/visual.json",
+    "bytes": 2152,
+    "sha256": "91de822485969148f52339a65bb25d78dd68bd63477d9fb042f8f4941b4a8174"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/376e895952ec45bcac52/visual.json",
+    "bytes": 11749,
+    "sha256": "5432ef65a3091e650805d87e206139f9cb883b99818521b926d4ede60ed7befa"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/3a9af7a0a93c4a2b9a30/visual.json",
+    "bytes": 6962,
+    "sha256": "074e8c09e3f2ed1d200a394453198d4c25050ef4f5849e84241846ff18937e0f"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/3d05d93e45e44ac2aed9/visual.json",
+    "bytes": 5915,
+    "sha256": "25d24058f88e21cd289efd5453a6947d599f2b27a9955480c0853ce1f2d8e0f5"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/44be52a535b04077a7a9/visual.json",
+    "bytes": 2221,
+    "sha256": "b108191f9c57fbd42ac47cfccef8fac0b8a70d898793bb722cd864cedd88adc6"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/4c6ee97379e345d78f1d/visual.json",
+    "bytes": 6954,
+    "sha256": "ece9ef727b8c5cd63c616ed846785d914bb6add91f7832c8615ae3d400760008"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/6602db609c5a438db90c/visual.json",
+    "bytes": 6951,
+    "sha256": "1321d1d1d7bb051a89068aad6d1abb693d213a5934a0f69b1f53d9719edb4540"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/709137cd7d6e47c59ede/visual.json",
+    "bytes": 5466,
+    "sha256": "d6d258426d6a7a26912b214e46ba7138ad35952e540fba12dd35a58ab2723723"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/7f905c3e50304cbf8fc2/visual.json",
+    "bytes": 6938,
+    "sha256": "7d680b73872f1fea64fe3b402bf514c6304a40300115adb73803a895046cd1de"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/8a1311f4ac0b49e2bb7a/visual.json",
+    "bytes": 2209,
+    "sha256": "a93db84d3082ba8c4987b69d49b66cd2ebf3fa96c4fe7290f0e3faa9dc9ee299"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/93acd24a9c6f4300acef/visual.json",
+    "bytes": 1872,
+    "sha256": "509ef5c7191b60788bef635f366a0715a1ed24da3c1ae6887745590c3c846ea2"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/cd37859365cc486f81fb/visual.json",
+    "bytes": 5709,
+    "sha256": "e3383e8a5a32c7cbba7462574a77c4754df2930de5e63b8e69b575c34b17f10a"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/d28f42a3abf940b6957a/visual.json",
+    "bytes": 2223,
+    "sha256": "8119dfb9b8b2519fdc9d7a8e89d92dcd8332dca94b0edeb0dd34aea5be941b67"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/daeb7c1882874e09a3f8/visual.json",
+    "bytes": 6939,
+    "sha256": "b036cfcf0a3bff463abc04a47194da90a0f929504351ea5349421de742109e3f"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/e792db567eb54eccae29/visual.json",
+    "bytes": 6942,
+    "sha256": "6355dfe40ee36e66db1b4a1202773b67aaba01f273087f14c15df23ad29a8536"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/f16a3833d39742d58fef/visual.json",
+    "bytes": 2143,
+    "sha256": "2cf067db60de4e942cbeda858ad862702866d861b642d7c51192bd0b13f319b5"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/page.json",
+    "bytes": 2886,
+    "sha256": "7f102c2fff55d3cc5a4c96d9b72d577b38c1043590f34aa1c2bdde2e7487ae19"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/15e37cb2cb6c4179b09f/visual.json",
+    "bytes": 2249,
+    "sha256": "ac6b316ec9d48501ee004a90669efa14236148d802c8e8a118d8c1f2088ec3b4"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/160a12f8c42440db8ba3/visual.json",
+    "bytes": 1872,
+    "sha256": "2dd3f79f253bb27d85c52281face498b06401fdb3afc880d2210fd53e975670a"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/193d310eed464a088701/visual.json",
+    "bytes": 2155,
+    "sha256": "b2c3c3211f82b8adff94e6bf86bec3ef1aad1eb0eacb9f90b22c651c7d27b159"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/274bcd59dd234f52bcaa/visual.json",
+    "bytes": 4374,
+    "sha256": "fb36bcf622924a024f8fbd9d8b05fd59810c5b6cd915f25d7cfa3dd5b542f64c"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/2cce2c3bbace4a82a6ed/visual.json",
+    "bytes": 6938,
+    "sha256": "b73a421d564e84ffc219d2c4a0f622660cd9d005f5d8efb22c133f984d430736"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/2f0114553dfc4315b154/visual.json",
+    "bytes": 6942,
+    "sha256": "eac82d4c0a5befa79d420f7d69621d063d91309785a0a191ca5da16970092d26"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/2f0c01dd40d74985babc/visual.json",
+    "bytes": 2128,
+    "sha256": "d1d4a939cd6cafad6008165da3b74458e5b8dd89462edcba8bf753e11e4a72ea"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/5cc65f5a52914a5ab13e/visual.json",
+    "bytes": 4388,
+    "sha256": "ae2f790bceaed0395e9c712a8f207383c765d8cd2d14426849e8526ba2e06fe1"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/624a856f2be24bbeb284/visual.json",
+    "bytes": 3894,
+    "sha256": "b608e00d6e0413a10f5b18c0efc9c3c4c35916d7c8e894c40c1f2f07a578731b"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/7c6cd799fd704e998162/visual.json",
+    "bytes": 2142,
+    "sha256": "d82b13f54c51bed0fe7c012f96c902a55a66c1994bcc511a0860a82d5eae9a08"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/7cfcbcb7a2e64edabf7f/visual.json",
+    "bytes": 6962,
+    "sha256": "578e74d0e009936c4b15fc4e2f160c53851628e0988107d840dd9c9bd65b0c8b"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/8502c3451e57404da16e/visual.json",
+    "bytes": 2143,
+    "sha256": "7e822a9ab8ff918f3acb1f8fd539b35f5754a32049cee1b75b83c06f6d9b982f"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/8c807023afed48a89450/visual.json",
+    "bytes": 2177,
+    "sha256": "60d1e1861aa16a68515266800fd1158540a225c16cf0cd92257107d110c94f12"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/934fc6e020f84a50a3fb/visual.json",
+    "bytes": 2228,
+    "sha256": "58c4d5ea8149818d86e98ae9f4836efa0f1111601feeabf7879051e5bae51212"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/9a103b8054f4449b9810/visual.json",
+    "bytes": 6951,
+    "sha256": "1a7d0dfb623d1ffdb5b49c93f3facc0e0e13acad1dfd16e2cb95136be5658d6d"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/9fab9c18c29e4671823c/visual.json",
+    "bytes": 3930,
+    "sha256": "0ef5c5da344f4a975281124bbbc7a747f2eaae022e05d91ddec7d3533ad5d901"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/b8defc45b9c04746be30/visual.json",
+    "bytes": 2140,
+    "sha256": "50dbf12c717c3e66ec2b940136a48615fe4e326adae337e6b15759d31a8d4245"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/bab51405fef544aaa15b/visual.json",
+    "bytes": 2136,
+    "sha256": "312d5f5d79939ee467d7c8f9de01a4cf3f180b08a454025761f7473f6fb691b2"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/d119813c385546c1a86e/visual.json",
+    "bytes": 6939,
+    "sha256": "3421d6c59df3ae4253bc598af97be95b624f3525338e6cdeee6eed55ff09aa01"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/e121dd8fd27d4c27b525/visual.json",
+    "bytes": 6954,
+    "sha256": "55fd731cb9c4c0ddef204a2319b61501525ef875e3f8dca03b67635e0a27d83c"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/80a274802eb94f71b2be/page.json",
+    "bytes": 1179,
+    "sha256": "97445635afe57c223a39119ecf4aec2f8fbc8c50be608cd862cb595c3b8ea69e"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/80a274802eb94f71b2be/visuals/9dc508ec03f240748013/visual.json",
+    "bytes": 5880,
+    "sha256": "7d4f3cdc3102683816a5986920f5d649f3d326a7c9358d20ee4bf3121cb7686f"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/80a274802eb94f71b2be/visuals/c95452ea64b9469f8b30/visual.json",
+    "bytes": 5909,
+    "sha256": "c2dced4e0b8cdbf523eefa8a46116ec24d5bdd36e4b2ab0f34ed308b32d6a682"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/80a274802eb94f71b2be/visuals/fa177b15571f4be5ad0b/visual.json",
+    "bytes": 8310,
+    "sha256": "5eed18a15ee83b5380d33e7010698566f52472413798f5663dbaf126a6ba2c7a"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/page.json",
+    "bytes": 2874,
+    "sha256": "fc74db1b3bc6e242f1aa3a946b7fa4aca8ab934c0bd05a51dd7da9c9f4b6a489"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/04407ebd98c94712822a/visual.json",
+    "bytes": 5891,
+    "sha256": "2733193efe71a84f530a2e4eeaf504a7cb954ca9e4dec00fb9781606db276de2"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/0a3f1208d32c46828bd3/visual.json",
+    "bytes": 2195,
+    "sha256": "a108ad922e4e07c8fa1ddad37fda26a23105c45153a014d3b41d8dd735338111"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/0a8a0100197d46d2b97d/visual.json",
+    "bytes": 2177,
+    "sha256": "306c3b05592d11b85387d111b6bcef1cebcf25e2d40034b23327430b8d8eabe6"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/1b1d373f248f4521ac53/visual.json",
+    "bytes": 8287,
+    "sha256": "2a4739c05747fa06b87288dfdd2d198ba4e10472cd4227c62ae7d6b49adfd666"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/1ecf75d3889846b8a415/visual.json",
+    "bytes": 5910,
+    "sha256": "b7364ee88cfec88ccd95a256660d15f8e9de7b8e7c3abcdd57ace18d5c4e8656"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/237273b8dae14c578d2e/visual.json",
+    "bytes": 6951,
+    "sha256": "b9646c5a8686cc3bea690e4743f25bb32d9f2bc1606ff08183a4919b91a43d24"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/26566cc77c634ab7b7c7/visual.json",
+    "bytes": 5880,
+    "sha256": "ed43f5a69d13733610e3061ad7f60164c23492da90fbbcea937b088fcf031834"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/2da7d87c3e974c3195c9/visual.json",
+    "bytes": 2216,
+    "sha256": "8ab390c9c7f0e5f465cde29350e1db92e8d11a50692091338a1db62ad0f77fb5"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/6e3b0512cedf4d2da4a3/visual.json",
+    "bytes": 4529,
+    "sha256": "ee23d1d4d211483ea17437fe949bc9b7249f32a43c4b644c294d351264079482"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/7463128dcf034a67b9b1/visual.json",
+    "bytes": 6954,
+    "sha256": "d423df8e9bceb76a201a9956d2e70cdbb3da125dbebfeb35fd8c13281d98f044"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/84102abda34d46eb8ded/visual.json",
+    "bytes": 6962,
+    "sha256": "6566f8f2b3f17e95c8ac12d5bb83411102188d9731c9f32de736cd7331574417"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/91d66447a39e44a5ae47/visual.json",
+    "bytes": 6747,
+    "sha256": "3d1e923026ba82fe7c812002ca86550bfe38072fe2a2df8a5aeb6b0944df76c2"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/929dbdb1579f4ceeb75c/visual.json",
+    "bytes": 1872,
+    "sha256": "5c0f8f91d7948a39450ad129ce12a7b451f9bd8e0801220c3d467b3f47f9e053"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/9aff237bd09246c38b8c/visual.json",
+    "bytes": 5911,
+    "sha256": "0316af6270a73ea083768db25d8d89f84bd868f7fd8e220122562a40aeb350fa"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/9b24ef10e89d4cf4b42f/visual.json",
+    "bytes": 6938,
+    "sha256": "15e4092d14608ee52c46136d8000c3cb9e215dd20ad26d4eab4ef5d6de5d8566"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/b0b6fc7f1b4e4912a792/visual.json",
+    "bytes": 6857,
+    "sha256": "24870d288cf45c9b2d286380d83e4fef082c6fd429df003c51aa557338ead8f0"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/b5ba5443804f44cda44c/visual.json",
+    "bytes": 2140,
+    "sha256": "7772b3c0fb632cef05d335c878292a5235ca5db3566b0edba548354f3da202d2"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/c0d393cc5737462184c2/visual.json",
+    "bytes": 5882,
+    "sha256": "08935bf65d3468f0c911e3d4e53b54f7cf8e52720e7bddcab20ba36253219ff0"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/c9785b3baab34d489de8/visual.json",
+    "bytes": 2229,
+    "sha256": "e3e39d13ba723c823bf1cb1bdb86f2d8b3ff86a44f54d36c7eeee01b62a52ffb"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/cac94f270c6041d5b0d6/visual.json",
+    "bytes": 6939,
+    "sha256": "ae3cc7b84c0a0b45a794c4771149a0ad18128ad70af27e4ad27b42c79cb2e280"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/cbbe01e6760044279604/visual.json",
+    "bytes": 5912,
+    "sha256": "fe63f11c07fde0346d8f1f9b7606e24892cb10f74416c9d2b616e4ebc97f64a4"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/dda20401d53a4f9a893f/visual.json",
+    "bytes": 5868,
+    "sha256": "9507e33e9a8aa296e7e11c3f9f460d6ffb5cdea62a544a28faa47f93e275313c"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/e1c03e8c71164820b9f6/visual.json",
+    "bytes": 2143,
+    "sha256": "ea612d57245fa5f3e1cd7ff29ff3f9d67b1d0178c7dd7b23ce1357b4524a973a"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/e635245c715e4fc3bd41/visual.json",
+    "bytes": 6942,
+    "sha256": "6f68dc31e75dc48e935019577c15a9aff461608372052277afa9138ab32c856a"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/fef5cab765df4894b277/visual.json",
+    "bytes": 5892,
+    "sha256": "5653c990e7740ed68017b066794dfd9c703e76665d22615a299ffa16ac31bb0f"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/page.json",
+    "bytes": 1125,
+    "sha256": "32cd55f5f85bc723f79583b1b37a68d6a57f5e9a552b67d3950484bb6e104104"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/1289de0790444725bb1f/visual.json",
+    "bytes": 2197,
+    "sha256": "c345d9bc8673d97ea48b696d8d3875800f4fd6426fab184930b0a80152d80062"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/1d15163eb2a24780980e/visual.json",
+    "bytes": 8763,
+    "sha256": "da799ed08416da3b160df58eb323d3d3c24914e4d1b84c1d4ee86f82d139a743"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/2b50cfb637614b808af3/visual.json",
+    "bytes": 2086,
+    "sha256": "7a8a150b7b07addf2bc3d666fc4babc04dda521bf46f62b3b40e710188d922a8"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/4429897c186a4e81878e/visual.json",
+    "bytes": 5543,
+    "sha256": "97db438749122b1d1265ce37777ce353590a721b37d6b6c0b646a6bb5f2155a1"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/5a510c2b2137497694a7/visual.json",
+    "bytes": 2171,
+    "sha256": "ad34715827dfd6cabd9f239b1dd58ac1a8abac4626d15ac4f1e9b9298bfea95e"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/7b7643423a0c46b38d56/visual.json",
+    "bytes": 5529,
+    "sha256": "76791bdd91e7174d567a02fd7b672fa4d6f2c599f23d1a9881a7aba59e78ccc2"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/7d6f0c0c21d348efb445/visual.json",
+    "bytes": 5531,
+    "sha256": "490c25a2f689fc83cf13fb87b310a71a2e34d95505309b99b99f02c36d8c494b"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/8830695c49834288a4a2/visual.json",
+    "bytes": 8771,
+    "sha256": "c912e2026fa718937b12f217ab94a7729757fa0c807f4c5a0d35669575d5e06c"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/972e484578a8431cb8c0/visual.json",
+    "bytes": 2136,
+    "sha256": "4ed4ac9347c26c04e9f0e80664d16136c0920121e7c801d5889003e21374b9a9"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/a022e6f9ffda49f9a117/visual.json",
+    "bytes": 5554,
+    "sha256": "364275b01f4939e4bbec53901e86b6e58903789eb4f502cd78dbc5b45006e70d"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/page.json",
+    "bytes": 2883,
+    "sha256": "3b03834d0290094c5230c4dadfe434119192a5e25168155b28dd4bcb1046b7a0"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/0b5c201b60604c67a428/visual.json",
+    "bytes": 2143,
+    "sha256": "95947a68dd47272cc54ca49084b8872d339a917ec11ef586f2ceef1261730d0a"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/0f2b27a2d60847ec89af/visual.json",
+    "bytes": 5463,
+    "sha256": "a848e7653313b4ad6dc95befbcb63fef2cf38f3304e0c21535d93acc0778ef8c"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/16233170a916445489ef/visual.json",
+    "bytes": 5885,
+    "sha256": "788bedddf27703144604dd30a291a97b777388e77718dc7e41af19b639846963"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/175cdb0d7b634fcfa0a7/visual.json",
+    "bytes": 6951,
+    "sha256": "35316ce89fe33e44f3df0e04372dc58df9928970367941fe3b724bc7a29b74a2"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/2907d9e8c12d41f9ba58/visual.json",
+    "bytes": 5912,
+    "sha256": "b7ae7cbc189dd4412f795b2e693ef444c30af8c85efdc9e93736d613f00d2ec0"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/366a042d4f8c47e69402/visual.json",
+    "bytes": 5914,
+    "sha256": "97b57a0d9269c4b93d48dc7ec75a1155230e32523d826485997b9e1091a60407"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/3934aad39fde4ca0bca2/visual.json",
+    "bytes": 4529,
+    "sha256": "5b9bb1de750122f4a6749fdf1e4d0c469b5443b077b305fa5b58cddd1e3fe8ad"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/4486d8d4bf3c4cac8d0f/visual.json",
+    "bytes": 6939,
+    "sha256": "9ae83a0ede1c5eb72fb0fea228f43df68af3cd481abafacd1fed1d8e128c9029"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/45b8e447e3874c598a18/visual.json",
+    "bytes": 1872,
+    "sha256": "f6363e75253a39792254992ee958c4d045f651c31901407acbc350284768acfb"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/8802fd85f3ef4313bf95/visual.json",
+    "bytes": 5890,
+    "sha256": "82dde57c5785644d6d6b79ea7fe3eced341a1a132c5b39979148c704d7b484ef"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/888a6e08e8eb44659e48/visual.json",
+    "bytes": 2218,
+    "sha256": "f5768c040fb3bf7a24e7ab8fa2605e55fda0690563208bf7ae840fda0598b3bb"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/911a603272af46bc993e/visual.json",
+    "bytes": 6942,
+    "sha256": "0828e307bbd37d694f70e9a3d53c817c37046d09addaf3c9f3361623e03ff1c2"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/9309c630a6e046aea388/visual.json",
+    "bytes": 5439,
+    "sha256": "d59ef7e3b93635e2ee385ec6a9fc241c34e77282ac04cbe9b9db9366d676103a"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/996db50c7ec7485ba8b3/visual.json",
+    "bytes": 6747,
+    "sha256": "aa9248469b19d476772ee31963d005b4e48d08c6355b717aa36e9de7082a71b1"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/c1a4f2193e3d48e59f63/visual.json",
+    "bytes": 2195,
+    "sha256": "32520fe5d075f16eb9fb0bf2e18cd6ce4691898abe4ffb9dc528b7d5bef61136"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/c29d60ca768944bca0f3/visual.json",
+    "bytes": 2225,
+    "sha256": "8852bf57e2f1cf291c92c68707ac60bfd8664ed48a775ef53b4bff0016ffd014"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/d3270e43eb764e7ca0bc/visual.json",
+    "bytes": 2143,
+    "sha256": "7963546346f4bde0d77e4486ac765ea0df031d664ac001511a8de0c27dcc9f9b"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/d3584d07a7ba4a2684ff/visual.json",
+    "bytes": 5431,
+    "sha256": "51935dbd57bfae619cfa4b3bcda1aad6c5522a4c60ecc8f0453e704eaaecc7a8"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/ed51000cf95a4b8486f3/visual.json",
+    "bytes": 13905,
+    "sha256": "f5168418458583f26c43392e755bf1226cf55528208bc83db41bfb1d3d3485da"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/f7db5ac5149a47778635/visual.json",
+    "bytes": 6938,
+    "sha256": "141fb5fb45dbcaf1a7c5adde618eb424663da4a6da5fa0367ea3a79eeb1ec2f2"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/f7e6e473b71145e7a055/visual.json",
+    "bytes": 6954,
+    "sha256": "2228cac73fb4cebe5dc84704053d5f2807c35e0688136f8a171747651a140d40"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/fdec7f075b7047e4be26/visual.json",
+    "bytes": 6962,
+    "sha256": "1454ad39cb3e0c467b8440020f34d0d99c0d0aaa3e53bf4a4772a1c4c04e1f2a"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/page.json",
+    "bytes": 2885,
+    "sha256": "f7aae1102a3de396f7660799d0ff2aa2d064cba849a1aa34681a728aaa9e98c2"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/09d8e16c213f4e6fbf2a/visual.json",
+    "bytes": 8308,
+    "sha256": "63ec79446f03ca175f874cf7807dde064333ae7a8ad7a51178873315ce7885e7"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/10e2e59151794cbc94ea/visual.json",
+    "bytes": 2205,
+    "sha256": "7a5b23a955de5d74b4436bd170edf1d11ef1826276231e1fb0a2565e2d60a6c5"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/1a1ea7c49e4b4c73974f/visual.json",
+    "bytes": 6747,
+    "sha256": "5db364ae1cb3cc9592a0895e017a891e380f503e235fb9434330275a7ab410b9"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/2520985baf1a404da9c1/visual.json",
+    "bytes": 6942,
+    "sha256": "445274013f15bb889cf362acf8c78d5f2126f4af4aeed31dbfe4a99996b46d40"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/2a2db24382dc487c970a/visual.json",
+    "bytes": 2227,
+    "sha256": "fc4a5f993563db0d3a5c8d9e3834a6e492f36395dc1feaebba9e2b75f54c083a"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/2c4add3be73647e9869c/visual.json",
+    "bytes": 2195,
+    "sha256": "d01e140a88f82a375b4e8f4cab6db70ad3a46b889561edcf293f1f8769a0e06a"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/2cb8c1cf80084aef8fc2/visual.json",
+    "bytes": 5422,
+    "sha256": "61b3d558810d13f8b4520f0f4c1eb38459a0b88b4463fb3dc66891432e3f6e3d"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/346a0a3712b747838488/visual.json",
+    "bytes": 5431,
+    "sha256": "f458e2210874e99de53390bad1f33024a0c9ec5bb475253578959f499bbf9a6c"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/34daf839971844d9902b/visual.json",
+    "bytes": 2139,
+    "sha256": "33d2ff8ed747da0af4a042349cb7f89c3ad2b1d76e0af75b91e07a4315b8433b"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/418105528ff24babb026/visual.json",
+    "bytes": 6951,
+    "sha256": "13861653d8ac608ff57068ef91fa06470b759c52a27eca539891fb20ff8b35ad"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/515854a27b9043c2a0ee/visual.json",
+    "bytes": 4529,
+    "sha256": "7009bfdfb2713569a5cd9e4cf0c4bd0ccccc9ca68a689659d4deff7301d7c87b"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/5c4f1155105940b181fb/visual.json",
+    "bytes": 6954,
+    "sha256": "dc0cca633c3f40e09613d96b23deee154ef9f262dca022d79fb351beec65deaa"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/775ebdcb1c3246debc1d/visual.json",
+    "bytes": 8289,
+    "sha256": "1d776be0bd48d2f9363d402176799daa7d5eb8e45cc7aadf5fb24cbd1a87986b"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/79b1f83768a146c6b4f2/visual.json",
+    "bytes": 2143,
+    "sha256": "c4a156683c2b1c557172c6c0f01acafc582a3cb3f7028b0b0b630da9db663453"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/93ee3fb068844329b057/visual.json",
+    "bytes": 6939,
+    "sha256": "8b5efb7b29b86a7cfdf7ff955c5aa341a43888d436d629d801d04315fc04ac09"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/af992346a8f845cd9e16/visual.json",
+    "bytes": 8771,
+    "sha256": "eac2557290ed555f3c188cc742d92d6bc3b76de4277b03fbbcdb3c13de147957"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/bf5a386a6d234387bde8/visual.json",
+    "bytes": 6938,
+    "sha256": "498ea513b16e51d79de4ee2e190c90860d37bb060d2d2ffd34bc28ff63290fa8"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/c7f8abf87b544dbb98d5/visual.json",
+    "bytes": 1872,
+    "sha256": "3e1fd7689853c0fcfb5b8f634337af14b4a72d97bf7a154087dfd0b2ee9c631c"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/d80da7913d4947d6a221/visual.json",
+    "bytes": 5455,
+    "sha256": "7e89aa67c449dfa28fae8701962ddfa43429c9f4b41b09b7a1fd0486cf61224c"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/e6ea5a0d804e4b7a9edf/visual.json",
+    "bytes": 6962,
+    "sha256": "802df9c01adda9219d1d4b46eab7f845c2e16be141553d2511fbc36e98f2d278"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/pages.json",
+    "bytes": 444,
+    "sha256": "0e363afd42e57704084e48761949520bb7ca90db7040ea1484aac01914fe5cab"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/report.json",
+    "bytes": 1969,
+    "sha256": "cb8e11597cff4dce63927f570aac0e79530bb835cd0fe6400ebb7225089a55e1"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.Report/definition/version.json",
+    "bytes": 149,
+    "sha256": "32bc72b8e7996a054f96e655c8dd8fda82e5f502532610b45bc21a18cffe30b6"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition.pbism",
+    "bytes": 166,
+    "sha256": "e761066d848bfaec8496b03ec887aa0a158a8c14a2b359240fc43ca46bb54fcf"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/cultures/es-ES.tmdl",
+    "bytes": 6848,
+    "sha256": "b970b39e05d147e0bf6d14ebc07684c921deb4a05ec30fa932f55291c1a5a057"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/database.tmdl",
+    "bytes": 36,
+    "sha256": "05e6e4d3963c40921d429c883e83714a9dd42aeadbb8470e671a6b38dbb34872"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/model.tmdl",
+    "bytes": 508,
+    "sha256": "38c7a17566b23a7c85f3d4dcc768c0ffc0991e429c95984ac21a1a6829a7c714"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/relationships.tmdl",
+    "bytes": 658,
+    "sha256": "12d6e85246d71f01a6c6bf15bf5769a27a854bd0308b8fd364097c6134f66cbe"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/tables/Dim_Demografia.tmdl",
+    "bytes": 750,
+    "sha256": "cba2b140f573168520b1b86287f6f80896c29efb1bd30452f07450cadbdb07bf"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/tables/Dim_IPRESS.tmdl",
+    "bytes": 2085,
+    "sha256": "08a3d0c2a342a8ba1d4c4f091120c03758bcdda8f4d4d32dca6c6ee20a6224f2"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/tables/Dim_Seguro.tmdl",
+    "bytes": 607,
+    "sha256": "6b258f6e523159c9a46d07534b11c437e93fd7e336af02250bf78e8eb0ee5aa3"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/tables/Dim_Servicio.tmdl",
+    "bytes": 762,
+    "sha256": "f155a400ed4a2a4563b98bd136dbfda50b6214e008d16f426563e7463889ce5d"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/tables/Dim_Tiempo.tmdl",
+    "bytes": 1505,
+    "sha256": "7b7ffa4834426b525e44f794c21d79b43ec7f31732ba0406a4c0a368c8cd14ee"
+  },
+  {
+    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/tables/Fact_Atenciones.tmdl",
+    "bytes": 15280,
+    "sha256": "ff5e89055fe1090da5d81d64e28866781eec2be49b0e2c955f4e88e1c796ebb9"
+  },
+  {
+    "archivo": "PowerBI/SIS_Final_3BD.pbip",
+    "bytes": 274,
+    "sha256": "5cdd91f00b710a1f220d9fe8218d0749edf840507fcd3d8ff20d9e02746e4402"
+  },
+  {
+    "archivo": "README.md",
+    "bytes": 8749,
+    "sha256": "fe3a70efa94b62c567b03d174720697d0746058a67dd05f2877b5871b37e1ad3"
+  },
+  {
+    "archivo": "RECONSTRUIR_BD.cmd",
+    "bytes": 197,
+    "sha256": "ea1d30a7ae21f5042639bcb82b69436c484d1e9985405f2b6f3348e89276d9a4"
+  },
+  {
+    "archivo": "app/Pendientes.ps1",
+    "bytes": 393,
+    "sha256": "b697607b22194c85f4c1a432618f80951037b0136a138807296f256bb89ea94b"
   },
   {
     "archivo": "app/aplicacion.py",
@@ -20,19 +925,9 @@
     "sha256": "093f6b6852608319847e1cc60e3872ba8d27c2d1d295fbcdaae5efff1c995ba9"
   },
   {
-    "archivo": "app/Pendientes.ps1",
-    "bytes": 393,
-    "sha256": "b697607b22194c85f4c1a432618f80951037b0136a138807296f256bb89ea94b"
-  },
-  {
     "archivo": "app/worker_sql.py",
     "bytes": 1210,
     "sha256": "2028b44230bde63b9b6e44a1f7e9244a88aabde76cc7fa858d5b781abad32ae6"
-  },
-  {
-    "archivo": "Configurar_Proyecto.ps1",
-    "bytes": 628,
-    "sha256": "b6ca9e6230c0c41026efab5b354761a42f82ec2fa4f9c690f4f6605ac613f03d"
   },
   {
     "archivo": "documentacion/01_arquitectura.png",
@@ -85,6 +980,16 @@
     "sha256": "005ed0b8a68b21ca2f5bf7d67c16af4846f5a926722e17d33938ff3306e57fc6"
   },
   {
+    "archivo": "documentacion/CATALOGO_KPI.md",
+    "bytes": 4198,
+    "sha256": "3d877da3e034212d940e220f9b0ad6e90d3721a25dffd22777d9a88f7e7cbd35"
+  },
+  {
+    "archivo": "documentacion/CIERRE_20261201.md",
+    "bytes": 3093,
+    "sha256": "7bb856cf415f1d767a71d4fa59ce94b2e184054d77528b3fbcef5c16d14485e1"
+  },
+  {
     "archivo": "documentacion/DIAGRAMA_COMPLETO.html",
     "bytes": 2185,
     "sha256": "81afb1752d093bd17ef32f99771f65bf9f12019ae22d7df55c71277c582e9354"
@@ -95,54 +1000,94 @@
     "sha256": "ac5dc09b05bccf7c9c60517c02a2dab1fed320e2131bd940c6a8b6177569b3c3"
   },
   {
+    "archivo": "documentacion/FUENTES_RUBRICA.md",
+    "bytes": 3898,
+    "sha256": "74ca24d0c51b5fde29946edd6dbabcf069e3f01418a2540a8a25027140367b8e"
+  },
+  {
+    "archivo": "documentacion/GUION_SUSTENTACION.md",
+    "bytes": 10502,
+    "sha256": "3434a3f883a9354e5a389b1404406216a806681f5e1aee41b381e982226adbab"
+  },
+  {
     "archivo": "documentacion/MANUAL_USUARIO.md",
-    "bytes": 2533,
-    "sha256": "95e12c103747602fee8703e25319a222fc06ac2a80251fa661d40acafe523200"
+    "bytes": 4822,
+    "sha256": "7915002bed5b8cdfc960ffdc35bcec80c9331ed92c8f8b956525b3e7ac6a5a0c"
+  },
+  {
+    "archivo": "documentacion/MATRIZ_CUMPLIMIENTO_RUBRICA.md",
+    "bytes": 4332,
+    "sha256": "8ed227c9b7ef7bda11e9902c902fbc32dcc9a78f5f43a08c37011f4bff8b0dd2"
+  },
+  {
+    "archivo": "documentacion/figuras/canvas_publico.png",
+    "bytes": 140362,
+    "sha256": "fa5a3535282a9252ea4875882242c5d7a908f6761db62fe4151cb7050db3811a"
+  },
+  {
+    "archivo": "documentacion/figuras/canvas_publico.svg",
+    "bytes": 5886,
+    "sha256": "dbbd0ddcf4d908c2b31f75f4ab9f7cbd661ed3938ea7c2bb6a22ee5deab78a62"
+  },
+  {
+    "archivo": "documentacion/figuras/ishikawa.png",
+    "bytes": 72193,
+    "sha256": "b4e77e03ef2463ed81bd533c81551384ce9be0b9f09c81b6bb1fa2e5ffa23ce8"
+  },
+  {
+    "archivo": "documentacion/figuras/ishikawa.svg",
+    "bytes": 4395,
+    "sha256": "fe340ab35590083af909fe8fae1816a0c1b3dc6fc9fdb5dd208636dd87c92c5f"
+  },
+  {
+    "archivo": "documentacion/figuras/logo_sis.png",
+    "bytes": 11034,
+    "sha256": "a63992734b410770de9d688895240a947ac414b347efa4e07bdde4179732c48a"
   },
   {
     "archivo": "ejemplos/01_nuevo_2026_UTF8.csv",
-    "bytes": 384,
-    "sha256": "20ca05428d3ce88de3043d864a639fbc302031603b10660132ca4986db94130a"
+    "bytes": 382,
+    "sha256": "3587b0ed0c7b11f608d7de173cac35a8911921948e9140489ff44e4eb40d3ec7"
   },
   {
     "archivo": "ejemplos/02_correccion_2026_UTF8.csv",
-    "bytes": 384,
-    "sha256": "6a4334d6b7952f2c14c5a06822170a4233411f7c1a8496c019f1b378e4fee7fd"
+    "bytes": 382,
+    "sha256": "ec4395ffa740b149b6c93440fd9bf5246991f3c2b515f2960614471ea1ca9f87"
   },
   {
     "archivo": "ejemplos/03_archivo_parcial_RECHAZADO.csv",
-    "bytes": 410,
-    "sha256": "4b2b5d3dab7b8ac38643cdc99e4931201fc7bf31616d19c34aae48b8e60a5720"
+    "bytes": 408,
+    "sha256": "925661777f555a8dfd02b2f6dccfed41950345cce9fdbc24d60cc35cfed928d7"
   },
   {
     "archivo": "ejemplos/04_windows1252_2026.csv",
-    "bytes": 374,
-    "sha256": "905d0bbc0760ffa9291c4065067d43dd77ec2ee5af58c651c369de7c20903fd9"
+    "bytes": 372,
+    "sha256": "936e52d92ec9a656357ce6688ef0a9b558b5571d791eafda81214bbd22cd1404"
   },
   {
     "archivo": "ejemplos/05_nulo_RECHAZADO.csv",
-    "bytes": 383,
-    "sha256": "ccc68e0f56a554977f8342edf5335a7a8fa47df687c1f5edd34dce444f99ed9e"
+    "bytes": 381,
+    "sha256": "eb649d3a5285967384f282cfe62f54c1fd928d035a3627824def6a62d6df1ab4"
   },
   {
     "archivo": "ejemplos/06_anio_no_autorizado_RECHAZADO.csv",
-    "bytes": 384,
-    "sha256": "462a9e6601057b1f173068dd33bcbaf585775b89d7404ca33d8c491c77ec5f19"
+    "bytes": 382,
+    "sha256": "288943deab149336aa6fccdf76de546498c57c4160e503c8e01b6807273f94a9"
   },
   {
     "archivo": "ejemplos/07_dos_aportes_iguales.csv",
-    "bytes": 575,
-    "sha256": "92d0d29edcb22bbb972a15ee49c209f773b77b373d86019746dca9f7e946c838"
+    "bytes": 572,
+    "sha256": "9c4666eea4584e57977e9e52d0b7d79283dfb70b057afa622686d8cbbb23ab11"
   },
   {
     "archivo": "ejemplos/08_truncamiento_RECHAZADO.csv",
-    "bytes": 1560,
-    "sha256": "99379a03f5e9d654e75a50821ee3df123a94bb062e0472fc86e2ba10ce2846b7"
+    "bytes": 1558,
+    "sha256": "8a91e62ce189661267275f8cae48fcb83ba84fc934503c1b9fe294b183956a05"
   },
   {
     "archivo": "ejemplos/09_texto_danado_RECHAZADO.csv",
-    "bytes": 380,
-    "sha256": "6fe46cbed713d313a991affb6a5062eb75fdc36441eca41802c3a1412aa5a36c"
+    "bytes": 378,
+    "sha256": "8476596694003164703ae12688d14425b1fe1469eacd0c8dc4455745adc7f676"
   },
   {
     "archivo": "ejemplos/10_utf16_2026.csv",
@@ -155,34 +1100,344 @@
     "sha256": "81d0d51d85d4260d274a1f34ce4aa6dc4c8274c66afff7685365dda89a02e1df"
   },
   {
+    "archivo": "entrega_final/Informe_Final_DataMart_SIS.docx",
+    "bytes": 409403,
+    "sha256": "124c58369d3182267daa515a1eaaa6e0b2995c635ddac0edafc87e60632aa74d"
+  },
+  {
+    "archivo": "entrega_final/Informe_Final_DataMart_SIS.md",
+    "bytes": 34583,
+    "sha256": "a83ea8b1f57ce873c4f4f26aec6138e582fe98f54412a789cf3ba5a9f60598b2"
+  },
+  {
+    "archivo": "entrega_final/Informe_Final_DataMart_SIS.pdf",
+    "bytes": 638202,
+    "sha256": "a038e4caad9c66817fa555a8aa33f99e43c33a90361be60747b173fc844a4acb"
+  },
+  {
+    "archivo": "entrega_final/Presentacion_Final_DataMart_SIS.pdf",
+    "bytes": 1298961,
+    "sha256": "e7445b3ce8a5005f07d8d6167d029d808d611fdf1f33f02935538632f18e833a"
+  },
+  {
+    "archivo": "evidencias/20261201/capturas/01_resumen.png",
+    "bytes": 125612,
+    "sha256": "40d479df8e430793136478739041a78cc3a284d1ce60dc2ec7ebfdfdb65a9f2c"
+  },
+  {
+    "archivo": "evidencias/20261201/capturas/07_calor.png",
+    "bytes": 130102,
+    "sha256": "3961be1d62e809f19d856ee43864988d7ef5b551f5eb476957307f6ead7271ac"
+  },
+  {
+    "archivo": "evidencias/20261201/consulta_sql.json",
+    "bytes": 60261,
+    "sha256": "7f853cec4492831bb1d27ee2c22bc1600839cc63bea8fdb9f1212d7e21d6fe5b"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/01_alta_snapshot_Publicaciones.json",
+    "bytes": 231,
+    "sha256": "5a019452ba2dbd15ad01280937772cc2a55bc020a9cf641359fe3468db792745"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/01_alta_snapshot_Rechazos.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/01_alta_snapshot_Validaciones.json",
+    "bytes": 321,
+    "sha256": "2f86356695072149146dfe92f17289708c4163d36d9044df260e04b79aef00c6"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/01_alta_snapshot_resultado.json",
+    "bytes": 256,
+    "sha256": "fac7fe47101565172439bab5e20a5b69243ad5ef9cb539c528a497193d8a97d9"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/02_correccion_Publicaciones.json",
+    "bytes": 231,
+    "sha256": "160683851e874fe73a89a322c700b10b96702b40f9992779a649ebda2b1d7902"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/02_correccion_Rechazos.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/02_correccion_Validaciones.json",
+    "bytes": 321,
+    "sha256": "5ee36d53d0b424fe08a5537239392369b30f98964e0bd8e1682986ac825cd6c6"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/02_correccion_resultado.json",
+    "bytes": 258,
+    "sha256": "95733f0fb1a2ea3defe23e997a64c83769d7e2727056a8864345eba79b7c24f2"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/03_idempotencia_Publicaciones.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/03_idempotencia_Rechazos.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/03_idempotencia_Validaciones.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/03_idempotencia_resultado.json",
+    "bytes": 267,
+    "sha256": "06bff9402ec8d2a7051a6730d1df5c428bd2c3556e14165e3a7abcad9526aae8"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/04_aportes_Publicaciones.json",
+    "bytes": 232,
+    "sha256": "a7b3a21f8fcd775a90fb7fc7508f57c03192f43f31aae02678d8d83d3f62f8f3"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/04_aportes_Rechazos.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/04_aportes_Validaciones.json",
+    "bytes": 323,
+    "sha256": "2077ea637c81e80caaedee9725d3fac5464536f28cf7cdad04bf4e36d6fc5a7f"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/04_aportes_resultado.json",
+    "bytes": 259,
+    "sha256": "a52aa43d25f41da6c59f128e88a465bf1c1bfba8e9a42c2f17cddd814b07bd98"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/05_nulo_Publicaciones.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/05_nulo_Rechazos.json",
+    "bytes": 220,
+    "sha256": "a5dc5c22cd5c5cb6295306cdbdb738019793cea8a509b7d3f8e3d4c88a10f3ad"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/05_nulo_Validaciones.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/05_nulo_resultado.json",
+    "bytes": 609,
+    "sha256": "482cd6f1c270d4589bb70d7c5f6fcd2c6b75850af4eb0b5dced6a3274b7f1ee3"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/06_anio_Publicaciones.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/06_anio_Rechazos.json",
+    "bytes": 214,
+    "sha256": "de5e8557d991ca0341fb637ff309e5acf1e21ab51502a6b4b98f093300e5ea41"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/06_anio_Validaciones.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/06_anio_resultado.json",
+    "bytes": 609,
+    "sha256": "adbc3270f1101a8a8e91eaa3d9ef6e5ef264a9ad609044941ee8a0828d3a1caa"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/07_largo_Publicaciones.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/07_largo_Rechazos.json",
+    "bytes": 272,
+    "sha256": "a3e2e59e7f08a4b5dbb213dec61e6c6d16b1a9432f1710550ebf77614e25d672"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/07_largo_Validaciones.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/07_largo_resultado.json",
+    "bytes": 595,
+    "sha256": "35b6a4a411a5ec581fba4567a1818fb688c584c5664ef9db19f5559e1a028a3a"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/08_encoding_Publicaciones.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/08_encoding_Rechazos.json",
+    "bytes": 220,
+    "sha256": "485baec324889b5308398af57ba5c5017a1f8fd60baa66219398cad71c677743"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/08_encoding_Validaciones.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/08_encoding_resultado.json",
+    "bytes": 609,
+    "sha256": "09eb7fc47ba7b393da11062496f1854ecd3c075f502641eced95071dfa719338"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/09_rollback_Publicaciones.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/09_rollback_Rechazos.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/09_rollback_Validaciones.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/09_rollback_resultado.json",
+    "bytes": 588,
+    "sha256": "23efb0c5b79549911cdec545271647fcadbfbae15c39a63b3487390be538ca26"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/10_incremental_alta_Publicaciones.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/10_incremental_alta_Rechazos.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/10_incremental_alta_Validaciones.json",
+    "bytes": 323,
+    "sha256": "5fa41818a6984295fc312a2777f31996020afb143e3252c756d7c4c284b566a9"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/10_incremental_alta_resultado.json",
+    "bytes": 259,
+    "sha256": "a0537ed9660d3ab25f0dc930187843136a5bb28f8cae1fe084e6b051fb1e07a3"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/11_incremental_cambio_Publicaciones.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/11_incremental_cambio_Rechazos.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/11_incremental_cambio_Validaciones.json",
+    "bytes": 323,
+    "sha256": "aa7b5f4d1102d22ba8aa070f6f90d6b524902afd25fb75b8a763affad1ee48c8"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/11_incremental_cambio_resultado.json",
+    "bytes": 268,
+    "sha256": "c9e02e3cfdc429f293233679c0afbf367429dffa2153d71ba5ea9f2c752c8912"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/12_incremental_baja_Publicaciones.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/12_incremental_baja_Rechazos.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/12_incremental_baja_Validaciones.json",
+    "bytes": 321,
+    "sha256": "f0ee762f2975edc64cd6f830f80edebf7b96fc1914690e2638272a383d0fa015"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/12_incremental_baja_resultado.json",
+    "bytes": 259,
+    "sha256": "a373d4de91a39df866dc31ce43a653d997bc8d3b0ec5e3f0ea68151d93bb48f3"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/13_cola_eventos_Publicaciones.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/13_cola_eventos_Rechazos.json",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/13_cola_eventos_Validaciones.json",
+    "bytes": 321,
+    "sha256": "27bfb4df133c3e27da0e2cd76bf916786694f262b0d04b03dcad74efb6372ee3"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/13_cola_eventos_resultado.json",
+    "bytes": 268,
+    "sha256": "c8776756aab145c2d95136333ec65a1767a88d3760baceca646e9669bb9b4326"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/14_sin_pendientes_resultado.json",
+    "bytes": 221,
+    "sha256": "83dc4c00ac2315982d34789f4c934d6a50dbaa8b363a083466cc4d1e204e572a"
+  },
+  {
+    "archivo": "evidencias/20261201/elt/resultado_pruebas.json",
+    "bytes": 5917,
+    "sha256": "f99b308ae0946389c6fe17b3bcb321766d50b7f763e866a395fb20f653e73d2d"
+  },
+  {
+    "archivo": "evidencias/20261201/excel_nativo.json",
+    "bytes": 1145,
+    "sha256": "441c033dc6ccf1bd2123ccf47e186431d6263a1d9c8692f539161394db18ceb5"
+  },
+  {
+    "archivo": "evidencias/20261201/mensual.csv",
+    "bytes": 1083,
+    "sha256": "d29e80ff024dd814b1a57ac594000007fc7eecf8f7e37cbe70b0c76ad4608ac0"
+  },
+  {
+    "archivo": "evidencias/20261201/powerbi_dax.json",
+    "bytes": 13219,
+    "sha256": "7997084203e3a1957116d6594736bf0d8de5dd20baf3eff1f1bc0c596d8c4a91"
+  },
+  {
+    "archivo": "evidencias/20261201/territorio_2025.csv",
+    "bytes": 3464,
+    "sha256": "238a43071899efbe91ccdd02b095a70a0d7b6ca2b8a383817c913a22975c61e8"
+  },
+  {
     "archivo": "excel/01_Diagnostico_SIS.xlsx",
-    "bytes": 35251,
-    "sha256": "b28d2ad58069a58e08b8b177279230a0d2f625d7681549d82a7e871199de5ef4"
+    "bytes": 29539,
+    "sha256": "9fc8e99f808bc55ce4b7cd9569ec5781cb7345b2166c2ab6edb24b26a8a2a137"
   },
   {
     "archivo": "excel/02_Estrategias_SIS.xlsx",
-    "bytes": 37251,
-    "sha256": "5efd21b4bfa24a247e1514616ef6e6394f30584d43fe8a27fda1b1b3df0fa3ca"
+    "bytes": 20394,
+    "sha256": "024cbd6e3b828d2a25277d592c60f03ae95da7e7e23708eeac3117ddda260023"
   },
   {
     "archivo": "excel/03_Balanced_Scorecard_SIS.xlsx",
-    "bytes": 31096,
-    "sha256": "12d13bba621e3dce6e6a9da70232ec044d62af8c9af8bdaa9e40469aaccda50c"
-  },
-  {
-    "archivo": "Inicializar.ps1",
-    "bytes": 2109,
-    "sha256": "e3c06a0c68b7daef1ca0b35573fca0eb61229c6c464edc8c5e4e743415f7da32"
-  },
-  {
-    "archivo": "INICIAR.cmd",
-    "bytes": 61,
-    "sha256": "98250e2980a254f5f39b51c0bf37ffb63af02e662e62174d0c3cf69d61d58922"
-  },
-  {
-    "archivo": "Iniciar.ps1",
-    "bytes": 689,
-    "sha256": "a2d0f822b0582b002ea5f06c910a601cc4be1396b97d003807edd988b2e2f5f1"
+    "bytes": 19643,
+    "sha256": "3cd8f3193763fab95b340eb7e8a894e80e73ab5bfd9d4985181bf11d94543dde"
   },
   {
     "archivo": "motor/Ejecutar_3BD.ps1",
@@ -191,28 +1446,13 @@
   },
   {
     "archivo": "motor/Ejecutar_Incremental.ps1",
-    "bytes": 1813,
-    "sha256": "be248cb78a7b31e087932fff071fba758a662660641198028df8c8a8d36959cc"
-  },
-  {
-    "archivo": "motor/fuentes/entrada.csv",
-    "bytes": 384,
-    "sha256": "6a4334d6b7952f2c14c5a06822170a4233411f7c1a8496c019f1b378e4fee7fd"
+    "bytes": 2050,
+    "sha256": "6a5cb57afe960f8bea9420ebeb75dc940e8b2ba0e66183471c66f0123bd4bf80"
   },
   {
     "archivo": "motor/Project.params",
     "bytes": 87,
     "sha256": "9bce5f525d4a3aba1975d684837d40f1a6b3a01c9acbfbf3c6aa7f659a957e2a"
-  },
-  {
-    "archivo": "motor/scripts/Compilar_Incremental.ps1",
-    "bytes": 2078,
-    "sha256": "5d77d4aa802d53db298b2390e85c6f7fa36e60be7ef4d042a09be4227bc7c8ce"
-  },
-  {
-    "archivo": "motor/scripts/CrearIncremental.cs",
-    "bytes": 11173,
-    "sha256": "7895f8b7c03428945a86d712df441f75854e89d084fc3de6a2031d0a6b37494c"
   },
   {
     "archivo": "motor/SIS_ELT_3BD.database",
@@ -233,6 +1473,21 @@
     "archivo": "motor/SIS_ELT_3BD.sln",
     "bytes": 689,
     "sha256": "3ce39fb26bd0e3ad6d0d263324a918b2963fa5dbaf34e5e5eebc3c6ec552bc01"
+  },
+  {
+    "archivo": "motor/fuentes/entrada.csv",
+    "bytes": 382,
+    "sha256": "ec4395ffa740b149b6c93440fd9bf5246991f3c2b515f2960614471ea1ca9f87"
+  },
+  {
+    "archivo": "motor/scripts/Compilar_Incremental.ps1",
+    "bytes": 2078,
+    "sha256": "5d77d4aa802d53db298b2390e85c6f7fa36e60be7ef4d042a09be4227bc7c8ce"
+  },
+  {
+    "archivo": "motor/scripts/CrearIncremental.cs",
+    "bytes": 11173,
+    "sha256": "7895f8b7c03428945a86d712df441f75854e89d084fc3de6a2031d0a6b37494c"
   },
   {
     "archivo": "motor/sql/10_iniciar.sql",
@@ -270,849 +1525,24 @@
     "sha256": "786a7b9f09fe92486af31b72307a621da3e90e8820b2082fe7ee591097fa6c8a"
   },
   {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/page.json",
-    "bytes": 1115,
-    "sha256": "df0c5a98465e8e0fbe839a1201bd4f6b085ea15859d438bf69e4aecfa4d68363"
+    "archivo": "pruebas/extraer_evidencia.ps1",
+    "bytes": 6252,
+    "sha256": "3903090c434173a075298cf022146f0dea5033db89a7f38b039a948dd490ea4a"
   },
   {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/1a7417a5261b4d08b044/visual.json",
-    "bytes": 12547,
-    "sha256": "4d6a290b47266a9e7c8f16f64b8c37cd72a274d5767e1c953270a3a454e92d34"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/2f478ead3e1f4bd1a272/visual.json",
-    "bytes": 6950,
-    "sha256": "2bbc38bf553461ebab9182b0b4d9442e5caea8ba42786a17f4af2a725c36d562"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/4d762ee877e048e495c0/visual.json",
-    "bytes": 10377,
-    "sha256": "d399b2f1868d5a63338f7584cd477c8cdd390e9ee13f474278d5f72f7b5c05c2"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/57a4dd28d64744488b6e/visual.json",
-    "bytes": 2138,
-    "sha256": "53e952b73fe2aae7c56dd6b9a7d5f3b736ff6ea7828f1e24fee6b8abc07bf291"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/807b288c2a33487e9c07/visual.json",
-    "bytes": 2142,
-    "sha256": "7cdea7f8cd118bc5223c2a2c7d3c5dd2bb73ea7d9511de6264f1c189283ab6d6"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/9632c4d865f1447282a3/visual.json",
-    "bytes": 6961,
-    "sha256": "7250c13981e6f3dbdd30781b3589833b5934af95ecf8e518a4a34a8aef47c928"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/a396a2f19e9e4c889ef2/visual.json",
-    "bytes": 2218,
-    "sha256": "0ca5de90da90c61d6258d84008b7b846f6d1b12b909ae6a04e7c1621243767a4"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/aca4cf6e4e5d4048b5c5/visual.json",
-    "bytes": 6953,
-    "sha256": "e2d7684daa0ece8a5f192579cd01f63f11c7819556e706af06b68dee4e9cdacd"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/ae08049aabd14a52b286/visual.json",
-    "bytes": 2195,
-    "sha256": "a561f425c36edd96a23b4fcc70ea4cdc5dd3623e0d95ee6789c667f671dabc2b"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/b38a50bb88314db2889f/visual.json",
-    "bytes": 6941,
-    "sha256": "39a96a0469c5afeec35054a0bc44d0939474147732a3d64a4065fe1b89d3e884"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/b8081be94a7c4bbcacf4/visual.json",
-    "bytes": 6938,
-    "sha256": "13f6d4b37d8d1fb6de705c7f68ec492c4883a2bc23aaa6dbf32086717e530980"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/be28c29166ba4f2c8a96/visual.json",
-    "bytes": 5520,
-    "sha256": "200c82fc9e18bad863e096330dedb692ba1b6321d500893486e4c66c7f4800f8"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/c3466f079e5e477ea336/visual.json",
-    "bytes": 4364,
-    "sha256": "75a746e261e4ef422177681f4be241b56aed89a908f6d0038c03399c1461858e"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/d32b36326b6e4cb9ba4b/visual.json",
-    "bytes": 6937,
-    "sha256": "d4821e216d5298362b6d89a07bd8794e9c49cd3f813347f308432d76704a3eb1"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/d4a4c86545124a2b878c/visual.json",
-    "bytes": 1871,
-    "sha256": "e57fdd4ec31734f05c80b33f2d9fd019f396178bc0e31d8b7384135e70bb06b9"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/d4be6ec386944663ac16/visual.json",
-    "bytes": 2265,
-    "sha256": "4a5d8b5d70e82ea9aab8a4a5fdba9db6ac4d97c684b3fc4b537a8febf724be1b"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/e295d630725a46368637/visual.json",
-    "bytes": 5497,
-    "sha256": "55c8aa794240beb6379c2fc188abeb37304597000ff5b86ae82bb31b29df9c83"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/e49607b175df4f628c42/visual.json",
-    "bytes": 6805,
-    "sha256": "3b0d4d95dd316a6546e734ec0bf13f115699b20c3c7d2139264984268d324b65"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/eb1a9d629d654020bb80/visual.json",
-    "bytes": 6879,
-    "sha256": "5cb3fa5f62f5e86641fc6de9f8ed632cbd12fc1e3488fdd129aa63f8b8cf2ea5"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/2ee700c4427f421eb6a9/visuals/ff2a2ac587e743fc9c2b/visual.json",
-    "bytes": 2194,
-    "sha256": "c516cb577a12119318b732d8781a3e678d1bdc7fddf2d3d1c5d3e325ae6ce813"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/page.json",
-    "bytes": 1117,
-    "sha256": "dc27e6d673f021bc652db15992692715c8db09a468ec53111330e39e7991e34e"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/13b148e6fba348dcbd15/visual.json",
-    "bytes": 11089,
-    "sha256": "c83b367dec594aa08efa24c64e4fa3597735406c9a23855fa66be5fcfe7727f2"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/1a5088b32e2d4b259a18/visual.json",
-    "bytes": 5713,
-    "sha256": "cd312f10ed2906237f8930c3be9f342f28d57cb056935209c6f4312ac1090e74"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/2fb8664a11e2497fad15/visual.json",
-    "bytes": 5745,
-    "sha256": "a089948519dffd10fcb7643d6bf8b0bb8163d30afe2a5f928c393efb7292365b"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/34bacae4f78743d89743/visual.json",
-    "bytes": 2145,
-    "sha256": "7ba3618d35359c317b81854631a1c8a5b152c696e935252b3041776861c31265"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/376e895952ec45bcac52/visual.json",
-    "bytes": 11748,
-    "sha256": "fd624c385e759fd90b572a22dc5a3c8c8a85e21d34581489f0f6c33665e11768"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/3a9af7a0a93c4a2b9a30/visual.json",
-    "bytes": 6961,
-    "sha256": "0c50d60ac69adc5e432d448f3405a8465190b40f2f1aff3b774f0add493d04c8"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/3d05d93e45e44ac2aed9/visual.json",
-    "bytes": 5750,
-    "sha256": "08054b27c8caa4797badd368a95ee147dff1a353a5c9f3593d4ad34e995d18b3"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/44be52a535b04077a7a9/visual.json",
-    "bytes": 2220,
-    "sha256": "c2b8e4c6c6a40aedcd4e480a2c90e2ab697af4ee68c0d631da903112eafd1e18"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/4c6ee97379e345d78f1d/visual.json",
-    "bytes": 6953,
-    "sha256": "c2f3b6b537ae3658e8ea2eafd2b776cff1d9aec0608ef85cb85ebac6c012e4ee"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/6602db609c5a438db90c/visual.json",
-    "bytes": 6950,
-    "sha256": "5889ee1b99acbc056d7860742124251d4e51cbb36d749b0165a0012f71bd87d6"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/709137cd7d6e47c59ede/visual.json",
-    "bytes": 5465,
-    "sha256": "b5019842d6fbcf901f0f24b753e3329042994aca98e24305decf01c461f59a19"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/7f905c3e50304cbf8fc2/visual.json",
-    "bytes": 6937,
-    "sha256": "1e66c12d280ab93578c8d8c5ac379950d84bdbc862098b3356e211389e344430"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/8a1311f4ac0b49e2bb7a/visual.json",
-    "bytes": 2196,
-    "sha256": "eb9b2965f5279e1a9d7ae107d08bdd099446b290d9c5c85aaa90f40380022342"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/93acd24a9c6f4300acef/visual.json",
-    "bytes": 1871,
-    "sha256": "1bc84e735c73f6f915fa0e7c8fd36696e172e6ca1a63a7a9328576caf17bb4d2"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/cd37859365cc486f81fb/visual.json",
-    "bytes": 5714,
-    "sha256": "e70f16bbddbcc490e6327a26a482ca7fddb7390d79091d401eb2fccc4f72c37b"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/d28f42a3abf940b6957a/visual.json",
-    "bytes": 2222,
-    "sha256": "bfb5e49808cb9ffba64f0ed26252566d70585c8b8415c9cb9746a02383e35305"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/daeb7c1882874e09a3f8/visual.json",
-    "bytes": 6938,
-    "sha256": "982c30db89851a07dca893fa42a449a2736a11c0bd30778ac5c86519c4008433"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/e792db567eb54eccae29/visual.json",
-    "bytes": 6941,
-    "sha256": "28641630479248f37b5aba340b4fe000ba1d8391d7726d386305440fd6bc06f3"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/535e95fdfbe5474da7ce/visuals/f16a3833d39742d58fef/visual.json",
-    "bytes": 2142,
-    "sha256": "6baa59b6972121fce14e9398bba6404818c5fdb4c6eacba0a46817f2da9d83fa"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/page.json",
-    "bytes": 1124,
-    "sha256": "138bbdfd15165043623d675753fe6b13d60024887aed6bf07e41fb78d97bb0f0"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/15e37cb2cb6c4179b09f/visual.json",
-    "bytes": 2248,
-    "sha256": "ae7f8de9c98fc1f9bf5a5c5fa535e3b41a828b8d92c39bfb861164c7caf5bd10"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/160a12f8c42440db8ba3/visual.json",
-    "bytes": 1871,
-    "sha256": "2cc9281f0eef4f234f7f66cde16ea6c065688501da64fe01eaba8b62628780a1"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/193d310eed464a088701/visual.json",
-    "bytes": 2154,
-    "sha256": "a9d89416ed321685a6f93b214e6de290301baff5f75e3fb85667602470cfafc0"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/274bcd59dd234f52bcaa/visual.json",
-    "bytes": 4808,
-    "sha256": "e6e2cecc6a4086b3bf62b44637c9fcfb4e61d531e2633bc5fb8950e044ed6f71"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/2cce2c3bbace4a82a6ed/visual.json",
-    "bytes": 6937,
-    "sha256": "a6f2a0c7f53576b1f094b95ddb9e6255909e87ce5de4e9ba86dbbbdb850b03a1"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/2f0114553dfc4315b154/visual.json",
-    "bytes": 6941,
-    "sha256": "9cfa88c62e05e3c208cdc56b287406e87deab74ca5e75e350fa54546b438b369"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/2f0c01dd40d74985babc/visual.json",
-    "bytes": 2127,
-    "sha256": "60bdcd5eb0d98b6f4c8c4bc0a0a4830c2519c57d13a17e751c55217f2146a7e9"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/5cc65f5a52914a5ab13e/visual.json",
-    "bytes": 4807,
-    "sha256": "2e44cdc2adaec8d561aa067d472907b5575d398ed4f31d2b7dd07353ba982ebc"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/624a856f2be24bbeb284/visual.json",
-    "bytes": 3865,
-    "sha256": "47fc838570d8496e2ab0a303f02f701466e4ff30d2765b72fd3e54de4e011486"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/7c6cd799fd704e998162/visual.json",
-    "bytes": 2141,
-    "sha256": "f786916783af78c74845ab05c2e8e9a54ac3fd9997331493281976e366da6efd"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/7cfcbcb7a2e64edabf7f/visual.json",
-    "bytes": 6961,
-    "sha256": "5780f24e9a723ca009b78fb51b168a4feb52d3df3df9f8b0a0cf4ae272d1c0f6"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/8502c3451e57404da16e/visual.json",
-    "bytes": 2142,
-    "sha256": "d60ff8236791003236678502788288ff47bedbaa12f897ee3bb7d510e9a1c5b9"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/8c807023afed48a89450/visual.json",
-    "bytes": 2176,
-    "sha256": "0fed5d7760e2460399f40569fae697500706e0abb5a3ff7731bd28d48aced17d"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/934fc6e020f84a50a3fb/visual.json",
-    "bytes": 2227,
-    "sha256": "5dd4fab06a9f5c33b00199717e62179bb29282f3f434a8ff8843b19f4bd9740f"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/9a103b8054f4449b9810/visual.json",
-    "bytes": 6950,
-    "sha256": "5ee90086561549fe4dc51da5e2eaf876f66e2be1192139b086eead8a5858be0c"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/9fab9c18c29e4671823c/visual.json",
-    "bytes": 3929,
-    "sha256": "945b6948f1ae0fd4cdb30738f1a936295ce3ac1c1c1f9bb3de8b165e4b16437c"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/b8defc45b9c04746be30/visual.json",
-    "bytes": 2139,
-    "sha256": "cbcc7c1b939184473e90a996c83a9c5d51630355b24ab02b0a4956ec67653462"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/bab51405fef544aaa15b/visual.json",
-    "bytes": 2135,
-    "sha256": "ba65888df4cc3c591d7018d09ea022858282e1ffc3fc6d8c31dab966fa81a08c"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/d119813c385546c1a86e/visual.json",
-    "bytes": 6938,
-    "sha256": "fbff1a7f7311c5f65198148ab1ae3fac524dfb88a4e61b7c9a3cac4893e253b4"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/7470f0e8589e43978d45/visuals/e121dd8fd27d4c27b525/visual.json",
-    "bytes": 6953,
-    "sha256": "889ae132fb75527ce392e75933c823a5baeb5257a03000e9d9403b26535846c7"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/80a274802eb94f71b2be/page.json",
-    "bytes": 1178,
-    "sha256": "71727d632c31b02c260029b876ee88232e6bfef46cb58fc49a89547796ae6402"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/80a274802eb94f71b2be/visuals/9dc508ec03f240748013/visual.json",
-    "bytes": 5697,
-    "sha256": "8fa4e84cea0c39094e1d4c84f66e69c4c8cc0e8c3ad1bd058432a4944886805c"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/80a274802eb94f71b2be/visuals/c95452ea64b9469f8b30/visual.json",
-    "bytes": 5724,
-    "sha256": "abddd0784bdf131a4d97b0e4f9494631c2276b845345b0e7cfce063f1afc7084"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/80a274802eb94f71b2be/visuals/fa177b15571f4be5ad0b/visual.json",
-    "bytes": 8309,
-    "sha256": "a43a31f972bf635b34f47b3791d625991d626d6835412d021f094f8413b184ba"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/page.json",
-    "bytes": 1112,
-    "sha256": "f785c7ac993598500fc3344dc485a51e299c8f23db6ea65e42c3109cb1c189a3"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/04407ebd98c94712822a/visual.json",
-    "bytes": 5714,
-    "sha256": "d1323a3030e0c1902136847506a108cfa1073e278d8444e580deeb266baa4723"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/0a3f1208d32c46828bd3/visual.json",
-    "bytes": 2194,
-    "sha256": "abf8a2847bbd3867ac75cf44255893436a484aa617cd61df7b9c8fd488823ccf"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/0a8a0100197d46d2b97d/visual.json",
-    "bytes": 2192,
-    "sha256": "cee2f9a7be14cb410c27d8bd8feef88cc0af3df6e6455594a1bc74ebedc93f68"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/1b1d373f248f4521ac53/visual.json",
-    "bytes": 8286,
-    "sha256": "beefdc3a8349354fe9f3f51d2c4fbfe4addc626f05e002cbe962fd2010c5004c"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/1ecf75d3889846b8a415/visual.json",
-    "bytes": 5741,
-    "sha256": "a32c93834502ac37d2cc425b3f38cd16702722b34cdeaae93542ccb766f2f7e4"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/237273b8dae14c578d2e/visual.json",
-    "bytes": 6950,
-    "sha256": "19939a8bc6ad8e36556932cbef71448c5a69404bb8e69b8053c2c49900994447"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/26566cc77c634ab7b7c7/visual.json",
-    "bytes": 5715,
-    "sha256": "05e8c2eae452567fd1c465dbbc8f6e3d2151c9118995246988b0ec76a98ce582"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/2da7d87c3e974c3195c9/visual.json",
-    "bytes": 2215,
-    "sha256": "54bf421a44d2e24650038286158db5ed0964e4ad09bf20070b398c6cd739ecc9"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/6e3b0512cedf4d2da4a3/visual.json",
-    "bytes": 4364,
-    "sha256": "c2d35df7164a2689ddaaddcf746dd95b405537fe93e8f759fa6ea7d1bf500fb9"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/7463128dcf034a67b9b1/visual.json",
-    "bytes": 6953,
-    "sha256": "939bbb11400631d04068a492629adfc250248a9d8a745b8539efe0477b3ad7df"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/84102abda34d46eb8ded/visual.json",
-    "bytes": 6961,
-    "sha256": "4fb7c4d55ed78c2bf876c9703306a432969d396bc78f3d96019bb79709a2cc2b"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/91d66447a39e44a5ae47/visual.json",
-    "bytes": 6746,
-    "sha256": "52c4240924a21a40fb3ae47044deffaa05427657507aa71d20839e78b4ef8874"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/929dbdb1579f4ceeb75c/visual.json",
-    "bytes": 1871,
-    "sha256": "6817a7ef45da63fb2eb00daeef8d0d273c655298c9713ff17d7231c9b714e540"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/9aff237bd09246c38b8c/visual.json",
-    "bytes": 5746,
-    "sha256": "23f5929d31d5a2b31a0887282d29f725b77a01f17e0f2bf1b906d10b1bdd68bd"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/9b24ef10e89d4cf4b42f/visual.json",
-    "bytes": 6937,
-    "sha256": "15edbdccbe6e3bf8ed99924635f74c8c1ad0c635d9f64eb984ba4d853c5b8e62"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/b0b6fc7f1b4e4912a792/visual.json",
-    "bytes": 6862,
-    "sha256": "1a7402cd7a56336f6149889418fe7e6112a24d2005eb6fa53e04797724a7687b"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/b5ba5443804f44cda44c/visual.json",
-    "bytes": 2139,
-    "sha256": "e6b76c41a49e7dfc852843a5458982bfacc44e93837c8b962cac35c2a71254cd"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/c0d393cc5737462184c2/visual.json",
-    "bytes": 5699,
-    "sha256": "9fd63dd7bd646fb986a62048f42abf836e8a7946471946ef412674d59f11626f"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/c9785b3baab34d489de8/visual.json",
-    "bytes": 2244,
-    "sha256": "b9e610cf9e581c2fd8674a49cc57132cb678ac935acaeb7084af1d79b9cc842b"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/cac94f270c6041d5b0d6/visual.json",
-    "bytes": 6938,
-    "sha256": "ab57419395f6866352ee5309cb3fdc97997cfa5f7c8a03141037ae669316da1e"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/cbbe01e6760044279604/visual.json",
-    "bytes": 5753,
-    "sha256": "7b5490f1d84d7b3db10b2a9af4ce2778902f2ea68e6a2dd3deba5d3c70008209"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/dda20401d53a4f9a893f/visual.json",
-    "bytes": 5742,
-    "sha256": "eab456d79e7ea84e00c8c30e149a53fe21a44e55ea1824ae4d853b1107164946"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/e1c03e8c71164820b9f6/visual.json",
-    "bytes": 2142,
-    "sha256": "20d734b112ec49cee9efe34969c1a9761f52d0b92e548578b8b3bb11e0e0db1f"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/e635245c715e4fc3bd41/visual.json",
-    "bytes": 6941,
-    "sha256": "6d208f765e6c7ead107a31f5a8c628a3e0d6580de0f974dd70e5d888f5fa46fd"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/8f1b420abb7648b7b36a/visuals/fef5cab765df4894b277/visual.json",
-    "bytes": 5722,
-    "sha256": "c5ed0a2229c051e3046cd5baf5b7d4f2e56d7648402519df0f50e40352dae29c"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/page.json",
-    "bytes": 1124,
-    "sha256": "a0a4b333f1893eda6d222dcb64d26e0feb908a08937345713419bf5e6742aeea"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/1289de0790444725bb1f/visual.json",
-    "bytes": 2196,
-    "sha256": "34ca630154a511e4717cdf43e98625b1f9c1ac40de3d9ca7077eeebd830bca87"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/1d15163eb2a24780980e/visual.json",
-    "bytes": 8762,
-    "sha256": "868e9bf4516f65587793505f24b9d9ddde8278dffdd7eb8acb34b4f7a06da802"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/2b50cfb637614b808af3/visual.json",
-    "bytes": 2085,
-    "sha256": "520dbc2b3fa842a696bb5a14d596f39701c768d4477917e79a65d27c6d2062ae"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/4429897c186a4e81878e/visual.json",
-    "bytes": 5378,
-    "sha256": "84c7dbc494c2db3724ae3b31d7e32dfb5295bd293bb9eb6ffc550a211de1fd17"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/5a510c2b2137497694a7/visual.json",
-    "bytes": 2212,
-    "sha256": "30d577473a4035c9ece29475bc2696d2bac29d8e053fca6a3b7dc7c59fd4aa5b"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/7b7643423a0c46b38d56/visual.json",
-    "bytes": 5364,
-    "sha256": "30815c2b1dd8e41d3a29c4cb3969c719180c824810bb1f4423b3d845dc53d883"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/7d6f0c0c21d348efb445/visual.json",
-    "bytes": 5366,
-    "sha256": "8ce91fff622c368d1aabf8e8954a96f8d951676ccc350bdcdf9a4b9eaa04a00b"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/8830695c49834288a4a2/visual.json",
-    "bytes": 8770,
-    "sha256": "39b088695d48cc6e874f2604172cf9d270081233e7d4f4e36e481d84e37f6ed5"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/972e484578a8431cb8c0/visual.json",
-    "bytes": 2135,
-    "sha256": "def89af73ddcabb47a78dcafa2ef7b136be842d5579e3d46efb33a866cbd5476"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/a0700000000000000001/visuals/a022e6f9ffda49f9a117/visual.json",
-    "bytes": 5370,
-    "sha256": "e3a02a6681285d4a1ef788f808a43b98568d6e524d9e6cddf39cbfcdcc958b4b"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/page.json",
-    "bytes": 1121,
-    "sha256": "74c3fae090b493fb31737ab55b6f7ea624ac1a1b2b2005d84f6e8995d3ab71fb"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/0b5c201b60604c67a428/visual.json",
-    "bytes": 2142,
-    "sha256": "5c1f990d6a06c531ede8ac6df96d97e0ef373d8fc9ad416c36f27e04f0d0e966"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/0f2b27a2d60847ec89af/visual.json",
-    "bytes": 5462,
-    "sha256": "a68d844740271a4487caeba3fc6e4adbbb03f4476cdf1863de66708a4be1592e"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/16233170a916445489ef/visual.json",
-    "bytes": 5702,
-    "sha256": "1e30e29e049f44fabe352a4b4a6344c2d4d706c9f90cc347f5cd411b216be634"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/175cdb0d7b634fcfa0a7/visual.json",
-    "bytes": 6950,
-    "sha256": "fd68332fbacf790686888a00d4ca9a96faf083ad4684aecd762f68653911b345"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/2907d9e8c12d41f9ba58/visual.json",
-    "bytes": 5727,
-    "sha256": "c85051f48e0f7c017c074bf656e1ef72ffd8f42b4af11bd91ff4667e4ae2134e"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/366a042d4f8c47e69402/visual.json",
-    "bytes": 5749,
-    "sha256": "d09bfc2f4e074c1b98240fe6ef06e8512086a71cdce4e8a62803dffa613992ef"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/3934aad39fde4ca0bca2/visual.json",
-    "bytes": 4364,
-    "sha256": "ff8c480fae64aa483021bfe8e962253250f05c862be125560d2517f68dd789eb"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/4486d8d4bf3c4cac8d0f/visual.json",
-    "bytes": 6938,
-    "sha256": "4d5c32b20ec3448ac0e7a38daf342b1630ad3b5e14cdf498c7539e8a5a978880"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/45b8e447e3874c598a18/visual.json",
-    "bytes": 1871,
-    "sha256": "7f2eb7f0e387e3280fc8c031dbcfc329e5f6720dec60d5b4addffdca0dce91af"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/8802fd85f3ef4313bf95/visual.json",
-    "bytes": 5725,
-    "sha256": "25c111f9f2ab780ce6761a653b053be7e1bbc27de92cff96a121821a0a4fe30e"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/888a6e08e8eb44659e48/visual.json",
-    "bytes": 2217,
-    "sha256": "4132abeeeae5077f2ed8b17b9ed12f7d5df0bd0409238f294bc5786843a02ea6"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/911a603272af46bc993e/visual.json",
-    "bytes": 6941,
-    "sha256": "6a1ad4eccaf4b41232d8f692d889b2b32ebc2b81af7b6916603624290f18d3a1"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/9309c630a6e046aea388/visual.json",
-    "bytes": 5438,
-    "sha256": "7b362a8d25a9a321cc8d3ac57bbc00881afaceebc012e2128df98fbc7b081548"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/996db50c7ec7485ba8b3/visual.json",
-    "bytes": 6746,
-    "sha256": "abaed113c80ea59d4598ed3fc3bd15c729c7d97a5d7cbbfc84c93d33831b6080"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/c1a4f2193e3d48e59f63/visual.json",
-    "bytes": 2194,
-    "sha256": "9dc8df9579d2cf76a27459ad040693ccc55fd7308c2e8488ca9bd56948340492"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/c29d60ca768944bca0f3/visual.json",
-    "bytes": 2224,
-    "sha256": "7a1c4f076ccd5caba94ff80ea2828ce8b11fca12651638e13c950cac3b06900f"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/d3270e43eb764e7ca0bc/visual.json",
-    "bytes": 2142,
-    "sha256": "58029c095a115f449b345abb22d188301edabde7dd6a061782f18074b9135161"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/d3584d07a7ba4a2684ff/visual.json",
-    "bytes": 5430,
-    "sha256": "73302f44e04af16428e504c2784be04e221a117e205195e5fdd1b7299594c773"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/ed51000cf95a4b8486f3/visual.json",
-    "bytes": 13904,
-    "sha256": "df7496fc1fa0dd34eb16c3c1cf7bdc2902a43b2ea23e7d1a582e98e7eb60307f"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/f7db5ac5149a47778635/visual.json",
-    "bytes": 6937,
-    "sha256": "cb0955a78c69fcc5a5c6bcdaca5195bc48cd120bb350c1fa1a35442e20d6b7dd"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/f7e6e473b71145e7a055/visual.json",
-    "bytes": 6953,
-    "sha256": "8f6cb86b9c1ea403f36b43c96c542e81ad18520268a2fd7e90879aefd1754acc"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/bd20b191fe124f358892/visuals/fdec7f075b7047e4be26/visual.json",
-    "bytes": 6961,
-    "sha256": "004cc54527fcfec7fffd8e241210a40d36af667692eb90f14c02c1a922e9a6a3"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/page.json",
-    "bytes": 1123,
-    "sha256": "41911e75806c308c50d2865cffd4f9bf549790b85c363e4fa074acd269ca3235"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/09d8e16c213f4e6fbf2a/visual.json",
-    "bytes": 8307,
-    "sha256": "6656099ffd42a4bded44b7206a600015b4fe5d771fe5309b55290c20eaacd29b"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/10e2e59151794cbc94ea/visual.json",
-    "bytes": 2204,
-    "sha256": "e36f00632d12f9cd840f0e106978cf5ac401ca89a4b486b624c8e2e13e7e1461"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/1a1ea7c49e4b4c73974f/visual.json",
-    "bytes": 6746,
-    "sha256": "572093ce105771189c278b8401fa82fa9a00aa133f0a21ad681cf028a4671249"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/2520985baf1a404da9c1/visual.json",
-    "bytes": 6941,
-    "sha256": "58a70e71f59a60ded33170ff7465afe4acc896022a89d1d9dae78763634634e0"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/2a2db24382dc487c970a/visual.json",
-    "bytes": 2226,
-    "sha256": "9b016973a8d083e3822645887d457135f7bff9cbe1f2f951a00bd2860bd44033"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/2c4add3be73647e9869c/visual.json",
-    "bytes": 2194,
-    "sha256": "d7c38f2a1c21377b81e8e78d4423dc1b64ad2934207ad3bbd488cb622d0f7672"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/2cb8c1cf80084aef8fc2/visual.json",
-    "bytes": 5421,
-    "sha256": "a6b726912fd4704cc182e1a83b3a04a490454fdb56f4a514927cc638ffacd2f3"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/346a0a3712b747838488/visual.json",
-    "bytes": 5430,
-    "sha256": "aab9bb9784afc283bcc7e4405e55bc9ac29c08654be0443df6ef6f06bc2b501c"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/34daf839971844d9902b/visual.json",
-    "bytes": 2138,
-    "sha256": "b017929b6a40702050c4cb840791896a5dbfe95398251e535a4bda7af4ed6571"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/418105528ff24babb026/visual.json",
-    "bytes": 6950,
-    "sha256": "ded31d264dfa2f8a9e69b66c9c2fe76f67710edb3376c8f3466e31051cae15b4"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/515854a27b9043c2a0ee/visual.json",
-    "bytes": 4364,
-    "sha256": "ffe7a99c7e052b37e47b81a696ad732ce6e43601c2d4534d917125fa6b969458"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/5c4f1155105940b181fb/visual.json",
-    "bytes": 6953,
-    "sha256": "097aca80ed9b7e67e47b338da88cc93a9c8b0664cc1b194a43ccb8480271205c"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/775ebdcb1c3246debc1d/visual.json",
-    "bytes": 8288,
-    "sha256": "0b00fac22e8e6d1c94678ab9844ca45d15d0328592b0f05a60c3e928e58c437d"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/79b1f83768a146c6b4f2/visual.json",
-    "bytes": 2142,
-    "sha256": "fbafacc06f10c9674bba8280e4a155306c710998ebf84256e8ffb8ae34cc9018"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/93ee3fb068844329b057/visual.json",
-    "bytes": 6938,
-    "sha256": "ab6029e61d1ff67ab85150bd64a189778e43a80ac17f2ed0f704754d3a802cf5"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/af992346a8f845cd9e16/visual.json",
-    "bytes": 8770,
-    "sha256": "d78f3bc7bb2fbe58a38288a5ed360925202cae2075e66754333a598ae3b62cf7"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/bf5a386a6d234387bde8/visual.json",
-    "bytes": 6937,
-    "sha256": "09788cd5d3ea09be32e95d8e26fd9589b109538b2f182a0422183302f4127d86"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/c7f8abf87b544dbb98d5/visual.json",
-    "bytes": 1871,
-    "sha256": "31e99f4e5a51b624c578d5569447a2f9bfe78f3d780e1edc902666b7e04be0c8"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/d80da7913d4947d6a221/visual.json",
-    "bytes": 5454,
-    "sha256": "631474b4cfd3bbe92dadd1ab95d8d3aa8d055302ac43ad6d527b4746b7b20577"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/e44524c138d743d8a03a/visuals/e6ea5a0d804e4b7a9edf/visual.json",
-    "bytes": 6961,
-    "sha256": "f5c2f14626f81b0c89cdc50cbe42e59954ed2dd88e141664c82ec535c6353c1d"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/pages/pages.json",
-    "bytes": 414,
-    "sha256": "0e7c32e4c0ff64917473e05c005e15508160e211e60ed6cc7ef66a3308a3c1c0"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/report.json",
-    "bytes": 1969,
-    "sha256": "cb8e11597cff4dce63927f570aac0e79530bb835cd0fe6400ebb7225089a55e1"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition/version.json",
-    "bytes": 149,
-    "sha256": "32bc72b8e7996a054f96e655c8dd8fda82e5f502532610b45bc21a18cffe30b6"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/definition.pbir",
-    "bytes": 234,
-    "sha256": "eeea6deb101f69ae2dd8721d10c97112f9d8d3f7a8aacd088b60eca66e81813e"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/StaticResources/RegisteredResources/Peru_departamentos.json",
-    "bytes": 306775,
-    "sha256": "293ca29054315b8fee3786388655139649868addd4de6d68d6e27b0f4a717ddd"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/StaticResources/RegisteredResources/SIS_Empresarial.json",
-    "bytes": 547,
-    "sha256": "c984ace1dfc88d0b9043873f816df683a1414aac28c0e7d5571ef82da32e0c40"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.Report/StaticResources/SharedResources/BaseThemes/Fluent2-CY26SU08.json",
-    "bytes": 95082,
-    "sha256": "e16d66ffdbbe1876bc243251e52c454d97c0cf230afdb18c04b10b60a9390e84"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/cultures/es-ES.tmdl",
-    "bytes": 6848,
-    "sha256": "b970b39e05d147e0bf6d14ebc07684c921deb4a05ec30fa932f55291c1a5a057"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/database.tmdl",
-    "bytes": 36,
-    "sha256": "05e6e4d3963c40921d429c883e83714a9dd42aeadbb8470e671a6b38dbb34872"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/model.tmdl",
-    "bytes": 508,
-    "sha256": "38c7a17566b23a7c85f3d4dcc768c0ffc0991e429c95984ac21a1a6829a7c714"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/relationships.tmdl",
-    "bytes": 658,
-    "sha256": "12d6e85246d71f01a6c6bf15bf5769a27a854bd0308b8fd364097c6134f66cbe"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/tables/Dim_Demografia.tmdl",
-    "bytes": 750,
-    "sha256": "cba2b140f573168520b1b86287f6f80896c29efb1bd30452f07450cadbdb07bf"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/tables/Dim_IPRESS.tmdl",
-    "bytes": 2085,
-    "sha256": "08a3d0c2a342a8ba1d4c4f091120c03758bcdda8f4d4d32dca6c6ee20a6224f2"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/tables/Dim_Seguro.tmdl",
-    "bytes": 607,
-    "sha256": "6b258f6e523159c9a46d07534b11c437e93fd7e336af02250bf78e8eb0ee5aa3"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/tables/Dim_Servicio.tmdl",
-    "bytes": 762,
-    "sha256": "f155a400ed4a2a4563b98bd136dbfda50b6214e008d16f426563e7463889ce5d"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/tables/Dim_Tiempo.tmdl",
-    "bytes": 1505,
-    "sha256": "7b7ffa4834426b525e44f794c21d79b43ec7f31732ba0406a4c0a368c8cd14ee"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition/tables/Fact_Atenciones.tmdl",
-    "bytes": 8794,
-    "sha256": "d211f7c236e1ab5a9be727d8072b413696c242bbf15fea39593b4af44c241b49"
-  },
-  {
-    "archivo": "PowerBI/SIS_Auto.SemanticModel/definition.pbism",
-    "bytes": 166,
-    "sha256": "e761066d848bfaec8496b03ec887aa0a158a8c14a2b359240fc43ca46bb54fcf"
-  },
-  {
-    "archivo": "PowerBI/SIS_Final_3BD.pbip",
-    "bytes": 274,
-    "sha256": "5cdd91f00b710a1f220d9fe8218d0749edf840507fcd3d8ff20d9e02746e4402"
+    "archivo": "pruebas/validar_elt_aislado.ps1",
+    "bytes": 7188,
+    "sha256": "48a1eab17cc8a6ab9bd615662a8fca67384836fa74d50d18af89d5ee0cd70381"
   },
   {
     "archivo": "pruebas/verificar_entrega.py",
-    "bytes": 1571,
-    "sha256": "2870a148bd8543ec4ced4e36d6911b3a0c75f314e570c1c5b668e180772af012"
+    "bytes": 3911,
+    "sha256": "b589a742939491190fe2e615d010e43d7e09e3966e5f89502d096539b7db319b"
   },
   {
-    "archivo": "README.md",
-    "bytes": 5936,
-    "sha256": "93afe85b49bf7a3e56725100571d9094c705a51272c461982ff3898b087a5874"
-  },
-  {
-    "archivo": "RECONSTRUIR_BD.cmd",
-    "bytes": 197,
-    "sha256": "ea1d30a7ae21f5042639bcb82b69436c484d1e9985405f2b6f3348e89276d9a4"
+    "archivo": "pruebas/verificar_modelo_powerbi.ps1",
+    "bytes": 4614,
+    "sha256": "ae8728e17a58a2f94ce274e227c40a055e13cb48bc8dfb6ae9e63b4bc9bf53ce"
   },
   {
     "archivo": "requirements.txt",
@@ -1136,8 +1566,8 @@
   },
   {
     "archivo": "sql/04_eventos.sql",
-    "bytes": 5406,
-    "sha256": "574412435cc43f6670d86f54c140ea327d5becbabc7a79331a0b524dee5cb29c"
+    "bytes": 5581,
+    "sha256": "2b8a362e9e968e255d61c42c1a9b95ab8b6dc2a15e03cc70c151a90c0c01ac9d"
   },
   {
     "archivo": "sql/05_vista.sql",
@@ -1146,8 +1576,8 @@
   },
   {
     "archivo": "sql/06_vistas_powerbi.sql",
-    "bytes": 1941,
-    "sha256": "5049af7c3651bdd7d4f6a5c867424071d727adb2139ba1e9c6557293cdc897d8"
+    "bytes": 1957,
+    "sha256": "71d2b67e8a317232cd60375b072a460d0a3ad4e4fe2bdbf3c0115deb6947d8f5"
   },
   {
     "archivo": "sql/07_aislamiento.sql",

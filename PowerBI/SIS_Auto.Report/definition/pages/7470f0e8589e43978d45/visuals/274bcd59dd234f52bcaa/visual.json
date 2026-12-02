@@ -79,7 +79,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Origen: SQL Server · SIS_Dimensional_DM.",
+                    "value": "Origen: SQL Server, SIS_DIMENSIONAL, vistas pbi.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14pt",
@@ -92,7 +92,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Se preservan las consultas y relaciones del archivo.",
+                    "value": "DirectQuery consulta el estado publicado.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14pt",
@@ -105,7 +105,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Las claves técnicas se ocultan y las medidas se organizan.",
+                    "value": "Fecha de consulta y fecha de publicación son diferentes.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14pt",
@@ -118,7 +118,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Para uso compartido: definir responsables, actualización",
+                    "value": "El historial conserva errores y permite su seguimiento.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14pt",
@@ -131,7 +131,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "y permisos en Power BI Service con la organización.",
+                    "value": "Para operación compartida se requieren gateway, permisos",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14pt",
@@ -144,20 +144,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Cartografía: geoBoundaries ADM1, dominio público;",
-                    "textStyle": {
-                      "fontFamily": "Segoe UI",
-                      "fontSize": "14pt",
-                      "color": "#526779",
-                      "fontWeight": "normal"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "referencia general, no límites legales certificados.",
+                    "value": "y responsables institucionales. Cartografía: geoBoundaries.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14pt",

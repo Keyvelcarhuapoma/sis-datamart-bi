@@ -79,7 +79,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "2018: enero–diciembre.",
+                    "value": "2018: enero–abril, 1.000.000 de filas.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14pt",
@@ -92,7 +92,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "2025: julio–diciembre.",
+                    "value": "2019: enero–febrero, 20.000 filas.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14pt",
@@ -105,7 +105,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "No existen registros de 2019–2024 en el modelo revisado.",
+                    "value": "2025: julio–diciembre, 20.000 filas.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14pt",
@@ -118,7 +118,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "La comparación usa exclusivamente julio–diciembre.",
+                    "value": "2026: pruebas sintéticas, visibles en la página técnica.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14pt",
@@ -131,7 +131,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Un mes ausente no se interpreta como cero.",
+                    "value": "Los extractos no representan años nacionales completos.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14pt",

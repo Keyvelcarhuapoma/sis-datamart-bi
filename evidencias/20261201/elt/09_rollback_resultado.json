@@ -1,0 +1,10 @@
+﻿{
+    "codigo_salida":  1,
+    "segundos":  4.1271537999999994,
+    "ssis_ram_pico_mb":  75.3,
+    "id_lote":  "D1169A31-A21B-46A3-A383-9DFC4795B40B",
+    "estado":  "ERROR",
+    "filas_dm":  null,
+    "atenciones_dm":  null,
+    "mensaje":  "Error al ejecutar la consulta \"DECLARE @Lote uniqueidentifier = \u0027d1169a31-a21b-46...\": \"Fallo controlado: rollback entre las tres bases.\". Posibles motivos del error: problemas con la consulta, la propiedad \"ResultSet\" no fue establecida correctamente, parámetros no establecidos correctamente o conexión mal establecida.\r\n"
+}

@@ -79,7 +79,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Primer nivel: nivel I o 1 / total. Referencia: 80%.",
+                    "value": "Primer nivel: I, 1 e I-1 a I-4 / total de atenciones.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14pt",
@@ -92,7 +92,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Regiones: excluye LIMA y LIMA METROPOLITANA.",
+                    "value": "Fuera de Lima: excluye Lima y regiones no informadas.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14pt",
@@ -105,7 +105,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Referencia: 70%. Se mantiene la fórmula del original.",
+                    "value": "SIS Gratuito: proporción de atenciones del plan.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14pt",
@@ -118,7 +118,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "SIS Gratuito: atenciones del plan / total. Referencia: 85%.",
+                    "value": "Sin metas institucionales aprobadas, no se muestran brechas.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14pt",
@@ -131,7 +131,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Las metas requieren una fuente institucional validada.",
+                    "value": "Ubigeo válido: control de formato y prefijo departamental.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14pt",
@@ -144,20 +144,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Mapa: ubigeo; si empieza en 00, región declarada.",
-                    "textStyle": {
-                      "fontFamily": "Segoe UI",
-                      "fontSize": "14pt",
-                      "color": "#526779",
-                      "fontWeight": "normal"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "42.511 atenciones recuperadas en el total de la base.",
+                    "value": "El mapa no certifica límites ni ubicación de cada IPRESS.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "14pt",

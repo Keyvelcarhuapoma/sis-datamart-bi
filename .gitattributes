@@ -8,3 +8,5 @@
 *.cmd text eol=crlf
 *.xlsx binary
 *.png binary
+*.pdf binary
+*.docx binary

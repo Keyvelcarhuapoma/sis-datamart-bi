@@ -101,7 +101,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Brecha frente a referencia 80%'"
+                  "Value": "'Atenciones sin nivel informado'"
                 }
               }
             },
@@ -166,7 +166,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Brecha frente a referencia 80%'"
+                  "Value": "'Atenciones sin nivel informado'"
                 }
               }
             }
@@ -186,11 +186,11 @@
                       "Entity": "Fact_Atenciones"
                     }
                   },
-                  "Property": "Brecha primer nivel pp"
+                  "Property": "% Nivel no informado"
                 }
               },
-              "queryRef": "Fact_Atenciones.Brecha primer nivel pp",
-              "nativeQueryRef": "Brecha primer nivel pp"
+              "queryRef": "Fact_Atenciones.% Nivel no informado",
+              "nativeQueryRef": "% Nivel no informado"
             }
           ]
         }
@@ -221,7 +221,7 @@
             "labelDisplayUnits": {
               "expr": {
                 "Literal": {
-                  "Value": "0D"
+                  "Value": "1D"
                 }
               }
             },
@@ -236,6 +236,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'Segoe UI Semibold'"
+                }
+              }
+            },
+            "displayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
                 }
               }
             }

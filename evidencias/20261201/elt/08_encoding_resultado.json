@@ -1,0 +1,10 @@
+﻿{
+    "codigo_salida":  1,
+    "segundos":  3.9352351,
+    "ssis_ram_pico_mb":  75.1,
+    "id_lote":  "2B98E0DF-C75C-4BF6-9D7F-9C8A3443F8D8",
+    "estado":  "ERROR",
+    "filas_dm":  null,
+    "atenciones_dm":  null,
+    "mensaje":  "Error al ejecutar la consulta \"DECLARE @Lote uniqueidentifier = \u00272b98e0df-c75c-4b...\": \"Snapshot invalido: se registraron rechazos. No se publica parcialmente un mes.\". Posibles motivos del error: problemas con la consulta, la propiedad \"ResultSet\" no fue establecida correctamente, parámetros no establecidos correctamente o conexión mal establecida.\r\n"
+}

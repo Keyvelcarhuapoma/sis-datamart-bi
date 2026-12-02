@@ -101,7 +101,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'REGIONES (CRITERIO ORIGINAL*)'"
+                  "Value": "'Atenciones fuera de Lima'"
                 }
               }
             },
@@ -166,7 +166,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'FUERA DE LIMA*'"
+                  "Value": "'Atenciones fuera de Lima'"
                 }
               }
             }
@@ -221,7 +221,7 @@
             "labelDisplayUnits": {
               "expr": {
                 "Literal": {
-                  "Value": "0D"
+                  "Value": "1D"
                 }
               }
             },
@@ -236,6 +236,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'Segoe UI Semibold'"
+                }
+              }
+            },
+            "displayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
                 }
               }
             }

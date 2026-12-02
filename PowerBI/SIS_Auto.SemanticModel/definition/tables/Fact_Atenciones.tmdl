@@ -10,76 +10,34 @@ table Fact_Atenciones
 		displayFolder: 01 Ejecutivo
 		lineageTag: 1196f7b4-b757-4d98-a4d2-9cfd353711b2
 
-	measure '% Atenciones en Regiones' = ```
-			
-			DIVIDE(
-			    CALCULATE(
-			        [Total Atenciones],
-			        NOT(Dim_IPRESS[region] IN {"LIMA METROPOLITANA", "LIMA"})
-			    ),
-			    [Total Atenciones],
-			    0
-			)
-			
-			```
+	measure '% Atenciones en Regiones' = DIVIDE(CALCULATE([Total Atenciones], KEEPFILTERS(NOT(Dim_IPRESS[region] IN {"LIMA", "LIMA METROPOLITANA", "", "0", "SIN DATO", "NO INFORMADO"}))), [Total Atenciones])
 		formatString: 0.0%
 		displayFolder: 04 Referencias
 		lineageTag: 32c11268-b0ea-464f-b34c-12d6016bea8f
 
-	measure '% Cobertura SIS Gratuito' = ```
-			
-			DIVIDE(
-			    CALCULATE(
-			        [Total Atenciones],
-			        SEARCH("GRATUITO", Dim_Seguro[plan_seguro], 1, 0) > 0
-			    ),
-			    [Total Atenciones],
-			    0
-			)
-			
-			```
+	measure '% Cobertura SIS Gratuito' = DIVIDE(CALCULATE([Total Atenciones], KEEPFILTERS(CONTAINSSTRING(Dim_Seguro[plan_seguro], "GRATUITO"))), [Total Atenciones])
 		formatString: 0.0%
 		displayFolder: 04 Referencias
 		lineageTag: 9581f0c8-ab76-46cb-ae34-9d9b435388ea
 
-	measure '% Atenciones Primer Nivel' = ```
-			
-			DIVIDE(
-			    CALCULATE(
-			        [Total Atenciones],
-			        Dim_IPRESS[nivel_eess] IN {"I", "1"}
-			    ),
-			    [Total Atenciones],
-			    0
-			)
-			
-			```
+	measure '% Atenciones Primer Nivel' = DIVIDE(CALCULATE([Total Atenciones], KEEPFILTERS(Dim_IPRESS[nivel_eess] IN {"I", "1", "I-1", "I-2", "I-3", "I-4"})), [Total Atenciones])
 		formatString: 0.0%
 		displayFolder: 04 Referencias
 		lineageTag: a6c6e1f2-d59f-4b4f-9dc2-7d24944a68f9
 
-	measure 'Meta Primer Nivel' = ```
-			0.80
-			
-			```
+	measure 'Meta Primer Nivel' = BLANK()
 		formatString: 0.0%
-		displayFolder: 04 Referencias
+		displayFolder: 99 Referencias retiradas
 		lineageTag: 19899c9a-d601-41e5-84aa-f95b49a31398
 
-	measure 'Meta Descentralizacion' = ```
-			0.70
-			
-			```
+	measure 'Meta Descentralizacion' = BLANK()
 		formatString: 0.0%
-		displayFolder: 04 Referencias
+		displayFolder: 99 Referencias retiradas
 		lineageTag: 51367230-85ac-4301-8225-ea5f4832debe
 
-	measure 'Meta SIS Gratuito' = ```
-			0.85
-			
-			```
+	measure 'Meta SIS Gratuito' = BLANK()
 		formatString: 0.0%
-		displayFolder: 04 Referencias
+		displayFolder: 99 Referencias retiradas
 		lineageTag: 2bf5d8bc-b792-43ac-8009-21173e9433ed
 
 	/// Atenciones de julio a diciembre de 2018. Conserva los filtros no temporales.
@@ -107,37 +65,37 @@ table Fact_Atenciones
 		lineageTag: 190fbd8f-be89-472e-b3cc-f09df4ab96f1
 
 	/// Establecimientos distintos con al menos un registro de atenciones positivas en el contexto seleccionado.
-	measure 'IPRESS con actividad' = CALCULATE(DISTINCTCOUNT(Fact_Atenciones[id_ipress_sk]), KEEPFILTERS(Fact_Atenciones[cantidad_atenciones] > 0))
+	measure 'IPRESS con actividad' = COUNTROWS(FILTER(VALUES(Dim_IPRESS[cod_ipress]), NOT(Dim_IPRESS[cod_ipress] IN {"", "0", "NO INFORMADO"}) && CALCULATE([Total Atenciones]) > 0))
 		formatString: #,0
 		displayFolder: 03 Territorio
 		lineageTag: 1ec15717-8b9e-44b2-919e-5ccd130b8b4f
 
-	/// Atenciones del territorio respecto al total nacional para los filtros no territoriales vigentes.
-	measure 'Participacion territorial' = DIVIDE([Total Atenciones], CALCULATE([Total Atenciones], REMOVEFILTERS(Dim_IPRESS)))
+	/// Atenciones del territorio respecto al total del extracto para los filtros no territoriales vigentes.
+	measure 'Participacion territorial' = DIVIDE([Total Atenciones], CALCULATE([Total Atenciones], REMOVEFILTERS(Dim_IPRESS[region], Dim_IPRESS[provincia], Dim_IPRESS[distrito], Dim_IPRESS[ubigeo_distrito], Dim_IPRESS[departamento_mapa])))
 		formatString: 0.0%
 		displayFolder: 03 Territorio
 		lineageTag: 420430ab-1feb-4a6a-8ee8-3d57e0cfc5de
 
-	/// Diferencia en puntos porcentuales respecto a la referencia heredada de 80%.
-	measure 'Brecha primer nivel pp' = ([% Atenciones Primer Nivel] - [Meta Primer Nivel]) * 100
+	/// Referencia retirada: no hay meta institucional acreditada. Devuelve BLANK().
+	measure 'Brecha primer nivel pp' = BLANK()
 		formatString: +0.0 "pp";-0.0 "pp";0.0 "pp"
-		displayFolder: 04 Referencias
+		displayFolder: 99 Referencias retiradas
 		lineageTag: c49ffa25-61a4-4438-8f38-e6ab783936cf
 
-	/// Brecha contra 70%. Mantiene exactamente la definicion territorial del archivo original.
-	measure 'Brecha regiones pp' = ([% Atenciones en Regiones] - [Meta Descentralizacion]) * 100
+	/// Referencia retirada: no hay meta institucional acreditada. Devuelve BLANK().
+	measure 'Brecha regiones pp' = BLANK()
 		formatString: +0.0 "pp";-0.0 "pp";0.0 "pp"
-		displayFolder: 04 Referencias
+		displayFolder: 99 Referencias retiradas
 		lineageTag: 539926fc-ac77-4286-9ba7-6f2161fb7a6f
 
-	/// Brecha contra 85%. Se refiere a participacion de atenciones y no a cobertura poblacional.
-	measure 'Brecha gratuito pp' = ([% Cobertura SIS Gratuito] - [Meta SIS Gratuito]) * 100
+	/// Referencia retirada: no hay meta institucional acreditada. Devuelve BLANK().
+	measure 'Brecha gratuito pp' = BLANK()
 		formatString: +0.0 "pp";-0.0 "pp";0.0 "pp"
-		displayFolder: 04 Referencias
+		displayFolder: 99 Referencias retiradas
 		lineageTag: 7c4eb491-c1da-474a-bcaf-6873143db8bd
 
 	/// Etiqueta explicita de la disponibilidad temporal verificada en el modelo.
-	measure 'Periodo seleccionado' = "ÁMBITO DE DEMOSTRACIÓN | CONSULTA DIRECTA"
+	measure 'Periodo seleccionado' = IF(SELECTEDVALUE(Dim_Tiempo[anio]) = 2026, "PRUEBAS SINTÉTICAS 2026", "DATOS REALES | EXTRACTOS PARCIALES")
 		displayFolder: 01 Ejecutivo
 		lineageTag: 7b351596-871a-4eec-9bb3-53d32e463dbc
 
@@ -193,6 +151,108 @@ table Fact_Atenciones
 	measure 'Consulta actual' = FORMAT(NOW(), "HH:mm:ss")
 		displayFolder: 00 Automatizacion
 		lineageTag: 8ab266d9-c73e-4efc-a9eb-76ebd6f94343
+
+	measure '% Nivel no informado' = DIVIDE(COALESCE(CALCULATE([Total Atenciones], KEEPFILTERS(Dim_IPRESS[nivel_eess] IN {"", "0", "NO INFORMADO", "SIN DATO"})),0),[Total Atenciones])
+		formatString: 0.00%
+		displayFolder: 06 Calidad de datos
+
+	measure '% Ubigeo no valido' = DIVIDE(COALESCE(CALCULATE([Total Atenciones], KEEPFILTERS(FILTER(Dim_IPRESS, LEN(Dim_IPRESS[ubigeo_distrito]) <> 6 || NOT(LEFT(Dim_IPRESS[ubigeo_distrito],2) IN {"01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25"}) || NOT(MID(Dim_IPRESS[ubigeo_distrito],3,1) IN {"0","1","2","3","4","5","6","7","8","9"}) || NOT(MID(Dim_IPRESS[ubigeo_distrito],4,1) IN {"0","1","2","3","4","5","6","7","8","9"}) || NOT(MID(Dim_IPRESS[ubigeo_distrito],5,1) IN {"0","1","2","3","4","5","6","7","8","9"}) || NOT(MID(Dim_IPRESS[ubigeo_distrito],6,1) IN {"0","1","2","3","4","5","6","7","8","9"})))),0),[Total Atenciones])
+		formatString: 0.00%
+		displayFolder: 06 Calidad de datos
+
+	measure 'Meses con datos' = DISTINCTCOUNT(Fact_Atenciones[id_tiempo_sk])
+		formatString: #,0
+		displayFolder: 06 Calidad de datos
+
+	measure 'Estado comparacion H2' = IF(ISBLANK([Atenciones H2 2018]), "Sin base 2018 para comparar H2", "Revisar equivalencia de muestra")
+		displayFolder: 06 Calidad de datos
+
+	measure 'Color calor' = IF(ISBLANK([Total Atenciones]), "#F3F6FA", SWITCH(TRUE(), [Participacion territorial] >= 0.2, "#5367B0", [Participacion territorial] >= 0.1, "#147482", [Participacion territorial] >= 0.03, "#A9D18E", "#E2EFDA"))
+		displayFolder: 06 Calidad de datos
+
+	measure Ene = CALCULATE([Total Atenciones], KEEPFILTERS(Dim_Tiempo[numero_mes] = 1))
+		formatString: #,0
+		displayFolder: 07 Calor mensual
+
+	measure 'Color Ene' = VAR p = CALCULATE([Participacion territorial], KEEPFILTERS(Dim_Tiempo[numero_mes] = 1)) RETURN IF(ISBLANK([Ene]), "#F3F6FA", SWITCH(TRUE(), p >= 0.2, "#8299CC", p >= 0.1, "#94ADD3", p >= 0.03, "#A9D18E", "#E2EFDA"))
+		displayFolder: 07 Calor mensual
+
+	measure Feb = CALCULATE([Total Atenciones], KEEPFILTERS(Dim_Tiempo[numero_mes] = 2))
+		formatString: #,0
+		displayFolder: 07 Calor mensual
+
+	measure 'Color Feb' = VAR p = CALCULATE([Participacion territorial], KEEPFILTERS(Dim_Tiempo[numero_mes] = 2)) RETURN IF(ISBLANK([Feb]), "#F3F6FA", SWITCH(TRUE(), p >= 0.2, "#8299CC", p >= 0.1, "#94ADD3", p >= 0.03, "#A9D18E", "#E2EFDA"))
+		displayFolder: 07 Calor mensual
+
+	measure Mar = CALCULATE([Total Atenciones], KEEPFILTERS(Dim_Tiempo[numero_mes] = 3))
+		formatString: #,0
+		displayFolder: 07 Calor mensual
+
+	measure 'Color Mar' = VAR p = CALCULATE([Participacion territorial], KEEPFILTERS(Dim_Tiempo[numero_mes] = 3)) RETURN IF(ISBLANK([Mar]), "#F3F6FA", SWITCH(TRUE(), p >= 0.2, "#8299CC", p >= 0.1, "#94ADD3", p >= 0.03, "#A9D18E", "#E2EFDA"))
+		displayFolder: 07 Calor mensual
+
+	measure Abr = CALCULATE([Total Atenciones], KEEPFILTERS(Dim_Tiempo[numero_mes] = 4))
+		formatString: #,0
+		displayFolder: 07 Calor mensual
+
+	measure 'Color Abr' = VAR p = CALCULATE([Participacion territorial], KEEPFILTERS(Dim_Tiempo[numero_mes] = 4)) RETURN IF(ISBLANK([Abr]), "#F3F6FA", SWITCH(TRUE(), p >= 0.2, "#8299CC", p >= 0.1, "#94ADD3", p >= 0.03, "#A9D18E", "#E2EFDA"))
+		displayFolder: 07 Calor mensual
+
+	measure May = CALCULATE([Total Atenciones], KEEPFILTERS(Dim_Tiempo[numero_mes] = 5))
+		formatString: #,0
+		displayFolder: 07 Calor mensual
+
+	measure 'Color May' = VAR p = CALCULATE([Participacion territorial], KEEPFILTERS(Dim_Tiempo[numero_mes] = 5)) RETURN IF(ISBLANK([May]), "#F3F6FA", SWITCH(TRUE(), p >= 0.2, "#8299CC", p >= 0.1, "#94ADD3", p >= 0.03, "#A9D18E", "#E2EFDA"))
+		displayFolder: 07 Calor mensual
+
+	measure Jun = CALCULATE([Total Atenciones], KEEPFILTERS(Dim_Tiempo[numero_mes] = 6))
+		formatString: #,0
+		displayFolder: 07 Calor mensual
+
+	measure 'Color Jun' = VAR p = CALCULATE([Participacion territorial], KEEPFILTERS(Dim_Tiempo[numero_mes] = 6)) RETURN IF(ISBLANK([Jun]), "#F3F6FA", SWITCH(TRUE(), p >= 0.2, "#8299CC", p >= 0.1, "#94ADD3", p >= 0.03, "#A9D18E", "#E2EFDA"))
+		displayFolder: 07 Calor mensual
+
+	measure Jul = CALCULATE([Total Atenciones], KEEPFILTERS(Dim_Tiempo[numero_mes] = 7))
+		formatString: #,0
+		displayFolder: 07 Calor mensual
+
+	measure 'Color Jul' = VAR p = CALCULATE([Participacion territorial], KEEPFILTERS(Dim_Tiempo[numero_mes] = 7)) RETURN IF(ISBLANK([Jul]), "#F3F6FA", SWITCH(TRUE(), p >= 0.2, "#8299CC", p >= 0.1, "#94ADD3", p >= 0.03, "#A9D18E", "#E2EFDA"))
+		displayFolder: 07 Calor mensual
+
+	measure Ago = CALCULATE([Total Atenciones], KEEPFILTERS(Dim_Tiempo[numero_mes] = 8))
+		formatString: #,0
+		displayFolder: 07 Calor mensual
+
+	measure 'Color Ago' = VAR p = CALCULATE([Participacion territorial], KEEPFILTERS(Dim_Tiempo[numero_mes] = 8)) RETURN IF(ISBLANK([Ago]), "#F3F6FA", SWITCH(TRUE(), p >= 0.2, "#8299CC", p >= 0.1, "#94ADD3", p >= 0.03, "#A9D18E", "#E2EFDA"))
+		displayFolder: 07 Calor mensual
+
+	measure Sep = CALCULATE([Total Atenciones], KEEPFILTERS(Dim_Tiempo[numero_mes] = 9))
+		formatString: #,0
+		displayFolder: 07 Calor mensual
+
+	measure 'Color Sep' = VAR p = CALCULATE([Participacion territorial], KEEPFILTERS(Dim_Tiempo[numero_mes] = 9)) RETURN IF(ISBLANK([Sep]), "#F3F6FA", SWITCH(TRUE(), p >= 0.2, "#8299CC", p >= 0.1, "#94ADD3", p >= 0.03, "#A9D18E", "#E2EFDA"))
+		displayFolder: 07 Calor mensual
+
+	measure Oct = CALCULATE([Total Atenciones], KEEPFILTERS(Dim_Tiempo[numero_mes] = 10))
+		formatString: #,0
+		displayFolder: 07 Calor mensual
+
+	measure 'Color Oct' = VAR p = CALCULATE([Participacion territorial], KEEPFILTERS(Dim_Tiempo[numero_mes] = 10)) RETURN IF(ISBLANK([Oct]), "#F3F6FA", SWITCH(TRUE(), p >= 0.2, "#8299CC", p >= 0.1, "#94ADD3", p >= 0.03, "#A9D18E", "#E2EFDA"))
+		displayFolder: 07 Calor mensual
+
+	measure Nov = CALCULATE([Total Atenciones], KEEPFILTERS(Dim_Tiempo[numero_mes] = 11))
+		formatString: #,0
+		displayFolder: 07 Calor mensual
+
+	measure 'Color Nov' = VAR p = CALCULATE([Participacion territorial], KEEPFILTERS(Dim_Tiempo[numero_mes] = 11)) RETURN IF(ISBLANK([Nov]), "#F3F6FA", SWITCH(TRUE(), p >= 0.2, "#8299CC", p >= 0.1, "#94ADD3", p >= 0.03, "#A9D18E", "#E2EFDA"))
+		displayFolder: 07 Calor mensual
+
+	measure Dic = CALCULATE([Total Atenciones], KEEPFILTERS(Dim_Tiempo[numero_mes] = 12))
+		formatString: #,0
+		displayFolder: 07 Calor mensual
+
+	measure 'Color Dic' = VAR p = CALCULATE([Participacion territorial], KEEPFILTERS(Dim_Tiempo[numero_mes] = 12)) RETURN IF(ISBLANK([Dic]), "#F3F6FA", SWITCH(TRUE(), p >= 0.2, "#8299CC", p >= 0.1, "#94ADD3", p >= 0.03, "#A9D18E", "#E2EFDA"))
+		displayFolder: 07 Calor mensual
 
 	column id_hecho_atencion
 		dataType: int64

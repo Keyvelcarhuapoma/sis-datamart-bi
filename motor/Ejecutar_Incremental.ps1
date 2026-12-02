@@ -24,7 +24,13 @@ if(-not $loteRaw -and $pendientesEventos -eq 0){
 }
 
 $archivoTecnico=Join-Path $root 'fuentes\entrada.csv'
-if($loteRaw){$env:SIS_LOTE_INCREMENTAL=$loteRaw}
-& (Join-Path $root 'Ejecutar_3BD.ps1') -Archivo $archivoTecnico -Modo SQL -CarpetaEvidencia $CarpetaEvidencia
-$env:SIS_LOTE_INCREMENTAL=$null
-if($LASTEXITCODE -ne 0){throw 'La ejecucion incremental de SSIS finalizo con error.'}
+$lotePrevio=$env:SIS_LOTE_INCREMENTAL
+try {
+ if($loteRaw){$env:SIS_LOTE_INCREMENTAL=$loteRaw}else{$env:SIS_LOTE_INCREMENTAL=$null}
+ # Ejecutar_3BD comprueba DTExec y el estado EXITOSO, y lanza una excepcion
+ # si cualquiera falla. Un script PowerShell no establece LASTEXITCODE:
+ # leerlo aqui confunde un valor nulo o anterior con un fallo de SSIS.
+ & (Join-Path $root 'Ejecutar_3BD.ps1') -Archivo $archivoTecnico -Modo SQL -CarpetaEvidencia $CarpetaEvidencia
+} finally {
+ $env:SIS_LOTE_INCREMENTAL=$lotePrevio
+}

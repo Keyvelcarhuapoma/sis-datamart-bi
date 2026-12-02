@@ -1,0 +1,10 @@
+﻿{
+    "codigo_salida":  1,
+    "segundos":  2.9377271,
+    "ssis_ram_pico_mb":  75.1,
+    "id_lote":  "44223B18-5AD8-4CD1-ACB9-71E4167AA90C",
+    "estado":  "ERROR",
+    "filas_dm":  null,
+    "atenciones_dm":  null,
+    "mensaje":  "Error al ejecutar la consulta \"DECLARE @Lote uniqueidentifier = \u002744223b18-5ad8-4c...\": \"Errores de lectura: lote conservado, no se publica parcialmente.\". Posibles motivos del error: problemas con la consulta, la propiedad \"ResultSet\" no fue establecida correctamente, parámetros no establecidos correctamente o conexión mal establecida.\r\n"
+}

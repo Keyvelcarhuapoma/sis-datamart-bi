@@ -1,0 +1,1420 @@
+﻿{
+    "capturado_utc":  "2026-12-01T18:57:14.5427524Z",
+    "metodo":  "Consulta directa SQL; agregados sin datos personales",
+    "ambito":  "Extractos parciales 2018, 2019, 2025; 2026 sintetico",
+    "anual":  [
+                  {
+                      "anio":  2018,
+                      "filas":  1000000,
+                      "atenciones":  9956107,
+                      "meses":  4,
+                      "primer_nivel":  8095219,
+                      "nivel_no_informado":  635,
+                      "gratuito":  9885719,
+                      "fuera_lima":  8387456,
+                      "ipress":  8012,
+                      "ubigeo_no_valido":  6211
+                  },
+                  {
+                      "anio":  2019,
+                      "filas":  20000,
+                      "atenciones":  199223,
+                      "meses":  2,
+                      "primer_nivel":  158661,
+                      "nivel_no_informado":  2,
+                      "gratuito":  197527,
+                      "fuera_lima":  175921,
+                      "ipress":  2917,
+                      "ubigeo_no_valido":  33
+                  },
+                  {
+                      "anio":  2025,
+                      "filas":  20000,
+                      "atenciones":  192821,
+                      "meses":  6,
+                      "primer_nivel":  140095,
+                      "nivel_no_informado":  106,
+                      "gratuito":  146545,
+                      "fuera_lima":  144694,
+                      "ipress":  6733,
+                      "ubigeo_no_valido":  0
+                  },
+                  {
+                      "anio":  2026,
+                      "filas":  9,
+                      "atenciones":  113,
+                      "meses":  7,
+                      "primer_nivel":  113,
+                      "nivel_no_informado":  0,
+                      "gratuito":  113,
+                      "fuera_lima":  41,
+                      "ipress":  5,
+                      "ubigeo_no_valido":  0
+                  }
+              ],
+    "mensual":  [
+                    {
+                        "anio":  2018,
+                        "mes":  1,
+                        "periodo_codigo":  201801,
+                        "filas":  523617,
+                        "atenciones":  5335807,
+                        "primer_nivel":  4331829,
+                        "gratuito":  5297343,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2018,
+                        "mes":  2,
+                        "periodo_codigo":  201802,
+                        "filas":  323207,
+                        "atenciones":  3096173,
+                        "primer_nivel":  2538290,
+                        "gratuito":  3074375,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2018,
+                        "mes":  3,
+                        "periodo_codigo":  201803,
+                        "filas":  152760,
+                        "atenciones":  1521490,
+                        "primer_nivel":  1222672,
+                        "gratuito":  1511370,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2018,
+                        "mes":  4,
+                        "periodo_codigo":  201804,
+                        "filas":  416,
+                        "atenciones":  2637,
+                        "primer_nivel":  2428,
+                        "gratuito":  2631,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2019,
+                        "mes":  1,
+                        "periodo_codigo":  201901,
+                        "filas":  13821,
+                        "atenciones":  123379,
+                        "primer_nivel":  103394,
+                        "gratuito":  122669,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2019,
+                        "mes":  2,
+                        "periodo_codigo":  201902,
+                        "filas":  6179,
+                        "atenciones":  75844,
+                        "primer_nivel":  55267,
+                        "gratuito":  74858,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2025,
+                        "mes":  7,
+                        "periodo_codigo":  202507,
+                        "filas":  3471,
+                        "atenciones":  29954,
+                        "primer_nivel":  23105,
+                        "gratuito":  22310,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2025,
+                        "mes":  8,
+                        "periodo_codigo":  202508,
+                        "filas":  3379,
+                        "atenciones":  31606,
+                        "primer_nivel":  24457,
+                        "gratuito":  23134,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2025,
+                        "mes":  9,
+                        "periodo_codigo":  202509,
+                        "filas":  3438,
+                        "atenciones":  34856,
+                        "primer_nivel":  26141,
+                        "gratuito":  26499,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2025,
+                        "mes":  10,
+                        "periodo_codigo":  202510,
+                        "filas":  3373,
+                        "atenciones":  30468,
+                        "primer_nivel":  23551,
+                        "gratuito":  22607,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2025,
+                        "mes":  11,
+                        "periodo_codigo":  202511,
+                        "filas":  3375,
+                        "atenciones":  36477,
+                        "primer_nivel":  21551,
+                        "gratuito":  28510,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2025,
+                        "mes":  12,
+                        "periodo_codigo":  202512,
+                        "filas":  2964,
+                        "atenciones":  29460,
+                        "primer_nivel":  21290,
+                        "gratuito":  23485,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2026,
+                        "mes":  1,
+                        "periodo_codigo":  202601,
+                        "filas":  1,
+                        "atenciones":  9,
+                        "primer_nivel":  9,
+                        "gratuito":  9,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2026,
+                        "mes":  2,
+                        "periodo_codigo":  202602,
+                        "filas":  1,
+                        "atenciones":  3,
+                        "primer_nivel":  3,
+                        "gratuito":  3,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2026,
+                        "mes":  6,
+                        "periodo_codigo":  202606,
+                        "filas":  1,
+                        "atenciones":  10,
+                        "primer_nivel":  10,
+                        "gratuito":  10,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2026,
+                        "mes":  8,
+                        "periodo_codigo":  202608,
+                        "filas":  1,
+                        "atenciones":  2,
+                        "primer_nivel":  2,
+                        "gratuito":  2,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2026,
+                        "mes":  9,
+                        "periodo_codigo":  202609,
+                        "filas":  1,
+                        "atenciones":  17,
+                        "primer_nivel":  17,
+                        "gratuito":  17,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2026,
+                        "mes":  10,
+                        "periodo_codigo":  202610,
+                        "filas":  2,
+                        "atenciones":  30,
+                        "primer_nivel":  30,
+                        "gratuito":  30,
+                        "region_no_informada":  0
+                    },
+                    {
+                        "anio":  2026,
+                        "mes":  11,
+                        "periodo_codigo":  202611,
+                        "filas":  2,
+                        "atenciones":  42,
+                        "primer_nivel":  42,
+                        "gratuito":  42,
+                        "region_no_informada":  0
+                    }
+                ],
+    "territorio_2025":  [
+                            {
+                                "region":  "AMAZONAS",
+                                "mes":  7,
+                                "atenciones":  715
+                            },
+                            {
+                                "region":  "AMAZONAS",
+                                "mes":  8,
+                                "atenciones":  817
+                            },
+                            {
+                                "region":  "AMAZONAS",
+                                "mes":  9,
+                                "atenciones":  612
+                            },
+                            {
+                                "region":  "AMAZONAS",
+                                "mes":  10,
+                                "atenciones":  653
+                            },
+                            {
+                                "region":  "AMAZONAS",
+                                "mes":  11,
+                                "atenciones":  484
+                            },
+                            {
+                                "region":  "AMAZONAS",
+                                "mes":  12,
+                                "atenciones":  560
+                            },
+                            {
+                                "region":  "ÁNCASH",
+                                "mes":  7,
+                                "atenciones":  2026
+                            },
+                            {
+                                "region":  "ÁNCASH",
+                                "mes":  8,
+                                "atenciones":  1586
+                            },
+                            {
+                                "region":  "ÁNCASH",
+                                "mes":  9,
+                                "atenciones":  2164
+                            },
+                            {
+                                "region":  "ÁNCASH",
+                                "mes":  10,
+                                "atenciones":  1875
+                            },
+                            {
+                                "region":  "ÁNCASH",
+                                "mes":  11,
+                                "atenciones":  1616
+                            },
+                            {
+                                "region":  "ÁNCASH",
+                                "mes":  12,
+                                "atenciones":  2153
+                            },
+                            {
+                                "region":  "APURÍMAC",
+                                "mes":  7,
+                                "atenciones":  942
+                            },
+                            {
+                                "region":  "APURÍMAC",
+                                "mes":  8,
+                                "atenciones":  686
+                            },
+                            {
+                                "region":  "APURÍMAC",
+                                "mes":  9,
+                                "atenciones":  633
+                            },
+                            {
+                                "region":  "APURÍMAC",
+                                "mes":  10,
+                                "atenciones":  620
+                            },
+                            {
+                                "region":  "APURÍMAC",
+                                "mes":  11,
+                                "atenciones":  717
+                            },
+                            {
+                                "region":  "APURÍMAC",
+                                "mes":  12,
+                                "atenciones":  618
+                            },
+                            {
+                                "region":  "AREQUIPA",
+                                "mes":  7,
+                                "atenciones":  1048
+                            },
+                            {
+                                "region":  "AREQUIPA",
+                                "mes":  8,
+                                "atenciones":  670
+                            },
+                            {
+                                "region":  "AREQUIPA",
+                                "mes":  9,
+                                "atenciones":  681
+                            },
+                            {
+                                "region":  "AREQUIPA",
+                                "mes":  10,
+                                "atenciones":  1046
+                            },
+                            {
+                                "region":  "AREQUIPA",
+                                "mes":  11,
+                                "atenciones":  906
+                            },
+                            {
+                                "region":  "AREQUIPA",
+                                "mes":  12,
+                                "atenciones":  562
+                            },
+                            {
+                                "region":  "AYACUCHO",
+                                "mes":  7,
+                                "atenciones":  1378
+                            },
+                            {
+                                "region":  "AYACUCHO",
+                                "mes":  8,
+                                "atenciones":  1562
+                            },
+                            {
+                                "region":  "AYACUCHO",
+                                "mes":  9,
+                                "atenciones":  1612
+                            },
+                            {
+                                "region":  "AYACUCHO",
+                                "mes":  10,
+                                "atenciones":  1240
+                            },
+                            {
+                                "region":  "AYACUCHO",
+                                "mes":  11,
+                                "atenciones":  1136
+                            },
+                            {
+                                "region":  "AYACUCHO",
+                                "mes":  12,
+                                "atenciones":  889
+                            },
+                            {
+                                "region":  "CAJAMARCA",
+                                "mes":  7,
+                                "atenciones":  2173
+                            },
+                            {
+                                "region":  "CAJAMARCA",
+                                "mes":  8,
+                                "atenciones":  2091
+                            },
+                            {
+                                "region":  "CAJAMARCA",
+                                "mes":  9,
+                                "atenciones":  2442
+                            },
+                            {
+                                "region":  "CAJAMARCA",
+                                "mes":  10,
+                                "atenciones":  2004
+                            },
+                            {
+                                "region":  "CAJAMARCA",
+                                "mes":  11,
+                                "atenciones":  2196
+                            },
+                            {
+                                "region":  "CAJAMARCA",
+                                "mes":  12,
+                                "atenciones":  1472
+                            },
+                            {
+                                "region":  "CALLAO",
+                                "mes":  7,
+                                "atenciones":  578
+                            },
+                            {
+                                "region":  "CALLAO",
+                                "mes":  8,
+                                "atenciones":  575
+                            },
+                            {
+                                "region":  "CALLAO",
+                                "mes":  9,
+                                "atenciones":  1183
+                            },
+                            {
+                                "region":  "CALLAO",
+                                "mes":  10,
+                                "atenciones":  222
+                            },
+                            {
+                                "region":  "CALLAO",
+                                "mes":  11,
+                                "atenciones":  1507
+                            },
+                            {
+                                "region":  "CALLAO",
+                                "mes":  12,
+                                "atenciones":  1342
+                            },
+                            {
+                                "region":  "CUSCO",
+                                "mes":  7,
+                                "atenciones":  1478
+                            },
+                            {
+                                "region":  "CUSCO",
+                                "mes":  8,
+                                "atenciones":  1180
+                            },
+                            {
+                                "region":  "CUSCO",
+                                "mes":  9,
+                                "atenciones":  1497
+                            },
+                            {
+                                "region":  "CUSCO",
+                                "mes":  10,
+                                "atenciones":  1412
+                            },
+                            {
+                                "region":  "CUSCO",
+                                "mes":  11,
+                                "atenciones":  1317
+                            },
+                            {
+                                "region":  "CUSCO",
+                                "mes":  12,
+                                "atenciones":  1509
+                            },
+                            {
+                                "region":  "HUANCAVELICA",
+                                "mes":  7,
+                                "atenciones":  1017
+                            },
+                            {
+                                "region":  "HUANCAVELICA",
+                                "mes":  8,
+                                "atenciones":  1140
+                            },
+                            {
+                                "region":  "HUANCAVELICA",
+                                "mes":  9,
+                                "atenciones":  878
+                            },
+                            {
+                                "region":  "HUANCAVELICA",
+                                "mes":  10,
+                                "atenciones":  726
+                            },
+                            {
+                                "region":  "HUANCAVELICA",
+                                "mes":  11,
+                                "atenciones":  1252
+                            },
+                            {
+                                "region":  "HUANCAVELICA",
+                                "mes":  12,
+                                "atenciones":  930
+                            },
+                            {
+                                "region":  "HUÁNUCO",
+                                "mes":  7,
+                                "atenciones":  1241
+                            },
+                            {
+                                "region":  "HUÁNUCO",
+                                "mes":  8,
+                                "atenciones":  1107
+                            },
+                            {
+                                "region":  "HUÁNUCO",
+                                "mes":  9,
+                                "atenciones":  1434
+                            },
+                            {
+                                "region":  "HUÁNUCO",
+                                "mes":  10,
+                                "atenciones":  1160
+                            },
+                            {
+                                "region":  "HUÁNUCO",
+                                "mes":  11,
+                                "atenciones":  983
+                            },
+                            {
+                                "region":  "HUÁNUCO",
+                                "mes":  12,
+                                "atenciones":  1436
+                            },
+                            {
+                                "region":  "ICA",
+                                "mes":  7,
+                                "atenciones":  404
+                            },
+                            {
+                                "region":  "ICA",
+                                "mes":  8,
+                                "atenciones":  952
+                            },
+                            {
+                                "region":  "ICA",
+                                "mes":  9,
+                                "atenciones":  455
+                            },
+                            {
+                                "region":  "ICA",
+                                "mes":  10,
+                                "atenciones":  585
+                            },
+                            {
+                                "region":  "ICA",
+                                "mes":  11,
+                                "atenciones":  305
+                            },
+                            {
+                                "region":  "ICA",
+                                "mes":  12,
+                                "atenciones":  457
+                            },
+                            {
+                                "region":  "JUNÍN",
+                                "mes":  7,
+                                "atenciones":  1707
+                            },
+                            {
+                                "region":  "JUNÍN",
+                                "mes":  8,
+                                "atenciones":  1223
+                            },
+                            {
+                                "region":  "JUNÍN",
+                                "mes":  9,
+                                "atenciones":  1063
+                            },
+                            {
+                                "region":  "JUNÍN",
+                                "mes":  10,
+                                "atenciones":  1255
+                            },
+                            {
+                                "region":  "JUNÍN",
+                                "mes":  11,
+                                "atenciones":  1835
+                            },
+                            {
+                                "region":  "JUNÍN",
+                                "mes":  12,
+                                "atenciones":  993
+                            },
+                            {
+                                "region":  "LA LIBERTAD",
+                                "mes":  7,
+                                "atenciones":  1395
+                            },
+                            {
+                                "region":  "LA LIBERTAD",
+                                "mes":  8,
+                                "atenciones":  1803
+                            },
+                            {
+                                "region":  "LA LIBERTAD",
+                                "mes":  9,
+                                "atenciones":  1576
+                            },
+                            {
+                                "region":  "LA LIBERTAD",
+                                "mes":  10,
+                                "atenciones":  2223
+                            },
+                            {
+                                "region":  "LA LIBERTAD",
+                                "mes":  11,
+                                "atenciones":  1650
+                            },
+                            {
+                                "region":  "LA LIBERTAD",
+                                "mes":  12,
+                                "atenciones":  1608
+                            },
+                            {
+                                "region":  "LAMBAYEQUE",
+                                "mes":  7,
+                                "atenciones":  540
+                            },
+                            {
+                                "region":  "LAMBAYEQUE",
+                                "mes":  8,
+                                "atenciones":  849
+                            },
+                            {
+                                "region":  "LAMBAYEQUE",
+                                "mes":  9,
+                                "atenciones":  884
+                            },
+                            {
+                                "region":  "LAMBAYEQUE",
+                                "mes":  10,
+                                "atenciones":  602
+                            },
+                            {
+                                "region":  "LAMBAYEQUE",
+                                "mes":  11,
+                                "atenciones":  866
+                            },
+                            {
+                                "region":  "LAMBAYEQUE",
+                                "mes":  12,
+                                "atenciones":  639
+                            },
+                            {
+                                "region":  "LIMA METROPOLITANA",
+                                "mes":  7,
+                                "atenciones":  5643
+                            },
+                            {
+                                "region":  "LIMA METROPOLITANA",
+                                "mes":  8,
+                                "atenciones":  7417
+                            },
+                            {
+                                "region":  "LIMA METROPOLITANA",
+                                "mes":  9,
+                                "atenciones":  8955
+                            },
+                            {
+                                "region":  "LIMA METROPOLITANA",
+                                "mes":  10,
+                                "atenciones":  7513
+                            },
+                            {
+                                "region":  "LIMA METROPOLITANA",
+                                "mes":  11,
+                                "atenciones":  11472
+                            },
+                            {
+                                "region":  "LIMA METROPOLITANA",
+                                "mes":  12,
+                                "atenciones":  7127
+                            },
+                            {
+                                "region":  "LIMA REGION",
+                                "mes":  7,
+                                "atenciones":  630
+                            },
+                            {
+                                "region":  "LIMA REGION",
+                                "mes":  8,
+                                "atenciones":  1049
+                            },
+                            {
+                                "region":  "LIMA REGION",
+                                "mes":  9,
+                                "atenciones":  1236
+                            },
+                            {
+                                "region":  "LIMA REGION",
+                                "mes":  10,
+                                "atenciones":  791
+                            },
+                            {
+                                "region":  "LIMA REGION",
+                                "mes":  11,
+                                "atenciones":  1083
+                            },
+                            {
+                                "region":  "LIMA REGION",
+                                "mes":  12,
+                                "atenciones":  1039
+                            },
+                            {
+                                "region":  "LORETO",
+                                "mes":  7,
+                                "atenciones":  790
+                            },
+                            {
+                                "region":  "LORETO",
+                                "mes":  8,
+                                "atenciones":  1125
+                            },
+                            {
+                                "region":  "LORETO",
+                                "mes":  9,
+                                "atenciones":  1413
+                            },
+                            {
+                                "region":  "LORETO",
+                                "mes":  10,
+                                "atenciones":  1217
+                            },
+                            {
+                                "region":  "LORETO",
+                                "mes":  11,
+                                "atenciones":  1118
+                            },
+                            {
+                                "region":  "LORETO",
+                                "mes":  12,
+                                "atenciones":  926
+                            },
+                            {
+                                "region":  "MADRE DE DIOS",
+                                "mes":  7,
+                                "atenciones":  118
+                            },
+                            {
+                                "region":  "MADRE DE DIOS",
+                                "mes":  8,
+                                "atenciones":  194
+                            },
+                            {
+                                "region":  "MADRE DE DIOS",
+                                "mes":  9,
+                                "atenciones":  99
+                            },
+                            {
+                                "region":  "MADRE DE DIOS",
+                                "mes":  10,
+                                "atenciones":  203
+                            },
+                            {
+                                "region":  "MADRE DE DIOS",
+                                "mes":  11,
+                                "atenciones":  185
+                            },
+                            {
+                                "region":  "MADRE DE DIOS",
+                                "mes":  12,
+                                "atenciones":  225
+                            },
+                            {
+                                "region":  "MOQUEGUA",
+                                "mes":  7,
+                                "atenciones":  157
+                            },
+                            {
+                                "region":  "MOQUEGUA",
+                                "mes":  8,
+                                "atenciones":  179
+                            },
+                            {
+                                "region":  "MOQUEGUA",
+                                "mes":  9,
+                                "atenciones":  274
+                            },
+                            {
+                                "region":  "MOQUEGUA",
+                                "mes":  10,
+                                "atenciones":  503
+                            },
+                            {
+                                "region":  "MOQUEGUA",
+                                "mes":  11,
+                                "atenciones":  84
+                            },
+                            {
+                                "region":  "MOQUEGUA",
+                                "mes":  12,
+                                "atenciones":  199
+                            },
+                            {
+                                "region":  "PASCO",
+                                "mes":  7,
+                                "atenciones":  591
+                            },
+                            {
+                                "region":  "PASCO",
+                                "mes":  8,
+                                "atenciones":  281
+                            },
+                            {
+                                "region":  "PASCO",
+                                "mes":  9,
+                                "atenciones":  410
+                            },
+                            {
+                                "region":  "PASCO",
+                                "mes":  10,
+                                "atenciones":  329
+                            },
+                            {
+                                "region":  "PASCO",
+                                "mes":  11,
+                                "atenciones":  598
+                            },
+                            {
+                                "region":  "PASCO",
+                                "mes":  12,
+                                "atenciones":  522
+                            },
+                            {
+                                "region":  "PIURA",
+                                "mes":  7,
+                                "atenciones":  1511
+                            },
+                            {
+                                "region":  "PIURA",
+                                "mes":  8,
+                                "atenciones":  1520
+                            },
+                            {
+                                "region":  "PIURA",
+                                "mes":  9,
+                                "atenciones":  1789
+                            },
+                            {
+                                "region":  "PIURA",
+                                "mes":  10,
+                                "atenciones":  1196
+                            },
+                            {
+                                "region":  "PIURA",
+                                "mes":  11,
+                                "atenciones":  1856
+                            },
+                            {
+                                "region":  "PIURA",
+                                "mes":  12,
+                                "atenciones":  1138
+                            },
+                            {
+                                "region":  "PUNO",
+                                "mes":  7,
+                                "atenciones":  1349
+                            },
+                            {
+                                "region":  "PUNO",
+                                "mes":  8,
+                                "atenciones":  1253
+                            },
+                            {
+                                "region":  "PUNO",
+                                "mes":  9,
+                                "atenciones":  1069
+                            },
+                            {
+                                "region":  "PUNO",
+                                "mes":  10,
+                                "atenciones":  1129
+                            },
+                            {
+                                "region":  "PUNO",
+                                "mes":  11,
+                                "atenciones":  971
+                            },
+                            {
+                                "region":  "PUNO",
+                                "mes":  12,
+                                "atenciones":  792
+                            },
+                            {
+                                "region":  "SAN MARTÍN",
+                                "mes":  7,
+                                "atenciones":  1351
+                            },
+                            {
+                                "region":  "SAN MARTÍN",
+                                "mes":  8,
+                                "atenciones":  880
+                            },
+                            {
+                                "region":  "SAN MARTÍN",
+                                "mes":  9,
+                                "atenciones":  485
+                            },
+                            {
+                                "region":  "SAN MARTÍN",
+                                "mes":  10,
+                                "atenciones":  1021
+                            },
+                            {
+                                "region":  "SAN MARTÍN",
+                                "mes":  11,
+                                "atenciones":  866
+                            },
+                            {
+                                "region":  "SAN MARTÍN",
+                                "mes":  12,
+                                "atenciones":  1168
+                            },
+                            {
+                                "region":  "TACNA",
+                                "mes":  7,
+                                "atenciones":  180
+                            },
+                            {
+                                "region":  "TACNA",
+                                "mes":  8,
+                                "atenciones":  166
+                            },
+                            {
+                                "region":  "TACNA",
+                                "mes":  9,
+                                "atenciones":  680
+                            },
+                            {
+                                "region":  "TACNA",
+                                "mes":  10,
+                                "atenciones":  243
+                            },
+                            {
+                                "region":  "TACNA",
+                                "mes":  11,
+                                "atenciones":  694
+                            },
+                            {
+                                "region":  "TACNA",
+                                "mes":  12,
+                                "atenciones":  368
+                            },
+                            {
+                                "region":  "TUMBES",
+                                "mes":  7,
+                                "atenciones":  317
+                            },
+                            {
+                                "region":  "TUMBES",
+                                "mes":  8,
+                                "atenciones":  413
+                            },
+                            {
+                                "region":  "TUMBES",
+                                "mes":  9,
+                                "atenciones":  389
+                            },
+                            {
+                                "region":  "TUMBES",
+                                "mes":  10,
+                                "atenciones":  130
+                            },
+                            {
+                                "region":  "TUMBES",
+                                "mes":  11,
+                                "atenciones":  119
+                            },
+                            {
+                                "region":  "TUMBES",
+                                "mes":  12,
+                                "atenciones":  162
+                            },
+                            {
+                                "region":  "UCAYALI",
+                                "mes":  7,
+                                "atenciones":  675
+                            },
+                            {
+                                "region":  "UCAYALI",
+                                "mes":  8,
+                                "atenciones":  888
+                            },
+                            {
+                                "region":  "UCAYALI",
+                                "mes":  9,
+                                "atenciones":  943
+                            },
+                            {
+                                "region":  "UCAYALI",
+                                "mes":  10,
+                                "atenciones":  570
+                            },
+                            {
+                                "region":  "UCAYALI",
+                                "mes":  11,
+                                "atenciones":  661
+                            },
+                            {
+                                "region":  "UCAYALI",
+                                "mes":  12,
+                                "atenciones":  626
+                            }
+                        ],
+    "servicios_2025":  [
+                           {
+                               "cod_servicio":  "056",
+                               "desc_servicio":  "CONSULTA EXTERNA",
+                               "atenciones":  64996
+                           },
+                           {
+                               "cod_servicio":  "001",
+                               "desc_servicio":  "CONTROL DE CRECIMIENTO Y DESARROLLO EN MENORES DE 0 - 4 AÑOS",
+                               "atenciones":  12281
+                           },
+                           {
+                               "cod_servicio":  "071",
+                               "desc_servicio":  "APOYO AL DIAGNÓSTICO",
+                               "atenciones":  12249
+                           },
+                           {
+                               "cod_servicio":  "062",
+                               "desc_servicio":  "ATENCIÓN POR EMERGENCIA O URGENCIA",
+                               "atenciones":  9522
+                           },
+                           {
+                               "cod_servicio":  "022",
+                               "desc_servicio":  "DETECCIÓN DE PROBLEMAS EN SALUD MENTAL",
+                               "atenciones":  8958
+                           },
+                           {
+                               "cod_servicio":  "018",
+                               "desc_servicio":  "SALUD REPRODUCTIVA (PLANIFICACIÓN FAMILIAR)",
+                               "atenciones":  8225
+                           },
+                           {
+                               "cod_servicio":  "906",
+                               "desc_servicio":  "CONSULTA EXTERNA POR PROFESIONALES NO MÉDICOS NI ODONTÓLOGOS",
+                               "atenciones":  7645
+                           },
+                           {
+                               "cod_servicio":  "007",
+                               "desc_servicio":  "SUPLEMENTO DE MICRONUTRIENTES",
+                               "atenciones":  7201
+                           },
+                           {
+                               "cod_servicio":  "061",
+                               "desc_servicio":  "ATENCIÓN EN TÓPICO",
+                               "atenciones":  6034
+                           },
+                           {
+                               "cod_servicio":  "075",
+                               "desc_servicio":  "ATENCIÓN EXTRAMURAL EN ZONA RURAL (VISITA DOMICILIARIA: RECUPERATIVO Y/O PREVENTIVO).",
+                               "atenciones":  5806
+                           }
+                       ],
+    "conciliacion":  [
+                         {
+                             "anio":  2018,
+                             "mes":  1,
+                             "filas_normalizada":  523617,
+                             "filas_dimensional":  523617,
+                             "atenciones_normalizada":  5335807,
+                             "atenciones_dimensional":  5335807,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2018,
+                             "mes":  2,
+                             "filas_normalizada":  323207,
+                             "filas_dimensional":  323207,
+                             "atenciones_normalizada":  3096173,
+                             "atenciones_dimensional":  3096173,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2018,
+                             "mes":  3,
+                             "filas_normalizada":  152760,
+                             "filas_dimensional":  152760,
+                             "atenciones_normalizada":  1521490,
+                             "atenciones_dimensional":  1521490,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2018,
+                             "mes":  4,
+                             "filas_normalizada":  416,
+                             "filas_dimensional":  416,
+                             "atenciones_normalizada":  2637,
+                             "atenciones_dimensional":  2637,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2019,
+                             "mes":  1,
+                             "filas_normalizada":  13821,
+                             "filas_dimensional":  13821,
+                             "atenciones_normalizada":  123379,
+                             "atenciones_dimensional":  123379,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2019,
+                             "mes":  2,
+                             "filas_normalizada":  6179,
+                             "filas_dimensional":  6179,
+                             "atenciones_normalizada":  75844,
+                             "atenciones_dimensional":  75844,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2025,
+                             "mes":  7,
+                             "filas_normalizada":  3471,
+                             "filas_dimensional":  3471,
+                             "atenciones_normalizada":  29954,
+                             "atenciones_dimensional":  29954,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2025,
+                             "mes":  8,
+                             "filas_normalizada":  3379,
+                             "filas_dimensional":  3379,
+                             "atenciones_normalizada":  31606,
+                             "atenciones_dimensional":  31606,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2025,
+                             "mes":  9,
+                             "filas_normalizada":  3438,
+                             "filas_dimensional":  3438,
+                             "atenciones_normalizada":  34856,
+                             "atenciones_dimensional":  34856,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2025,
+                             "mes":  10,
+                             "filas_normalizada":  3373,
+                             "filas_dimensional":  3373,
+                             "atenciones_normalizada":  30468,
+                             "atenciones_dimensional":  30468,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2025,
+                             "mes":  11,
+                             "filas_normalizada":  3375,
+                             "filas_dimensional":  3375,
+                             "atenciones_normalizada":  36477,
+                             "atenciones_dimensional":  36477,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2025,
+                             "mes":  12,
+                             "filas_normalizada":  2964,
+                             "filas_dimensional":  2964,
+                             "atenciones_normalizada":  29460,
+                             "atenciones_dimensional":  29460,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2026,
+                             "mes":  1,
+                             "filas_normalizada":  1,
+                             "filas_dimensional":  1,
+                             "atenciones_normalizada":  9,
+                             "atenciones_dimensional":  9,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2026,
+                             "mes":  2,
+                             "filas_normalizada":  1,
+                             "filas_dimensional":  1,
+                             "atenciones_normalizada":  3,
+                             "atenciones_dimensional":  3,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2026,
+                             "mes":  6,
+                             "filas_normalizada":  2,
+                             "filas_dimensional":  2,
+                             "atenciones_normalizada":  10,
+                             "atenciones_dimensional":  10,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2026,
+                             "mes":  8,
+                             "filas_normalizada":  1,
+                             "filas_dimensional":  1,
+                             "atenciones_normalizada":  2,
+                             "atenciones_dimensional":  2,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2026,
+                             "mes":  9,
+                             "filas_normalizada":  1,
+                             "filas_dimensional":  1,
+                             "atenciones_normalizada":  17,
+                             "atenciones_dimensional":  17,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2026,
+                             "mes":  10,
+                             "filas_normalizada":  2,
+                             "filas_dimensional":  2,
+                             "atenciones_normalizada":  30,
+                             "atenciones_dimensional":  30,
+                             "cumple":  1
+                         },
+                         {
+                             "anio":  2026,
+                             "mes":  11,
+                             "filas_normalizada":  2,
+                             "filas_dimensional":  2,
+                             "atenciones_normalizada":  42,
+                             "atenciones_dimensional":  42,
+                             "cumple":  1
+                         }
+                     ],
+    "integridad":  [
+                       {
+                           "base":  "SIS_RAW",
+                           "fk":  11,
+                           "no_confiables":  0
+                       },
+                       {
+                           "base":  "SIS_NORMALIZADA",
+                           "fk":  9,
+                           "no_confiables":  0
+                       },
+                       {
+                           "base":  "SIS_DIMENSIONAL",
+                           "fk":  5,
+                           "no_confiables":  0
+                       }
+                   ],
+    "calidad":  [
+                    {
+                        "filas":  1040009,
+                        "huerfanos":  0,
+                        "atenciones_negativas":  0,
+                        "meses_invalidos":  0
+                    }
+                ],
+    "publicacion":  [
+                        {
+                            "version":  46,
+                            "id_lote":  "739626FB-CC32-4C0B-9891-340989A72E34",
+                            "fecha":  "2026-11-10T23:40:06.0643442"
+                        }
+                    ],
+    "lotes":  [
+                  {
+                      "modo":  "SQL",
+                      "estado":  "RECIBIDO_SQL",
+                      "fecha_inicio":  "2026-11-11T00:16:23.2351704",
+                      "fecha_fin":  null,
+                      "filas_origen":  2,
+                      "filas_aceptadas":  null,
+                      "filas_rechazadas":  null,
+                      "filas_dm":  null,
+                      "atenciones_dm":  null
+                  },
+                  {
+                      "modo":  "SQL_DIRECTO",
+                      "estado":  "ERROR",
+                      "fecha_inicio":  "2026-11-11T00:15:37.1321255",
+                      "fecha_fin":  "2026-11-11T00:16:23.2339770",
+                      "filas_origen":  null,
+                      "filas_aceptadas":  null,
+                      "filas_rechazadas":  null,
+                      "filas_dm":  null,
+                      "atenciones_dm":  null
+                  },
+                  {
+                      "modo":  "SQL",
+                      "estado":  "ERROR",
+                      "fecha_inicio":  "2026-11-11T00:07:18.4744967",
+                      "fecha_fin":  "2026-11-11T00:16:23.2339770",
+                      "filas_origen":  1,
+                      "filas_aceptadas":  null,
+                      "filas_rechazadas":  null,
+                      "filas_dm":  null,
+                      "atenciones_dm":  null
+                  },
+                  {
+                      "modo":  "SQL_DIRECTO",
+                      "estado":  "ERROR",
+                      "fecha_inicio":  "2026-11-11T00:05:39.3497160",
+                      "fecha_fin":  "2026-11-11T00:07:18.4730840",
+                      "filas_origen":  null,
+                      "filas_aceptadas":  null,
+                      "filas_rechazadas":  null,
+                      "filas_dm":  null,
+                      "atenciones_dm":  null
+                  },
+                  {
+                      "modo":  "SQL",
+                      "estado":  "ERROR",
+                      "fecha_inicio":  "2026-11-10T23:53:31.7926500",
+                      "fecha_fin":  "2026-11-11T00:06:02.2994658",
+                      "filas_origen":  1,
+                      "filas_aceptadas":  null,
+                      "filas_rechazadas":  null,
+                      "filas_dm":  null,
+                      "atenciones_dm":  null
+                  },
+                  {
+                      "modo":  "SQL",
+                      "estado":  "ERROR",
+                      "fecha_inicio":  "2026-11-10T23:41:19.5651202",
+                      "fecha_fin":  "2026-11-10T23:52:39.7759730",
+                      "filas_origen":  1,
+                      "filas_aceptadas":  null,
+                      "filas_rechazadas":  null,
+                      "filas_dm":  null,
+                      "atenciones_dm":  null
+                  },
+                  {
+                      "modo":  "SQL",
+                      "estado":  "EXITOSO",
+                      "fecha_inicio":  "2026-11-10T23:28:21.7569642",
+                      "fecha_fin":  "2026-11-10T23:40:06.0653614",
+                      "filas_origen":  1,
+                      "filas_aceptadas":  1,
+                      "filas_rechazadas":  0,
+                      "filas_dm":  1040009,
+                      "atenciones_dm":  10348264
+                  },
+                  {
+                      "modo":  "SQL_DIRECTO",
+                      "estado":  "ERROR",
+                      "fecha_inicio":  "2026-11-10T23:27:19.6836931",
+                      "fecha_fin":  "2026-11-10T23:28:21.7545330",
+                      "filas_origen":  null,
+                      "filas_aceptadas":  null,
+                      "filas_rechazadas":  null,
+                      "filas_dm":  null,
+                      "atenciones_dm":  null
+                  },
+                  {
+                      "modo":  "SQL",
+                      "estado":  "EXITOSO",
+                      "fecha_inicio":  "2026-11-10T23:12:06.2220065",
+                      "fecha_fin":  "2026-11-10T23:26:59.4397253",
+                      "filas_origen":  1,
+                      "filas_aceptadas":  1,
+                      "filas_rechazadas":  0,
+                      "filas_dm":  1040008,
+                      "atenciones_dm":  10348239
+                  },
+                  {
+                      "modo":  "SQL_DIRECTO",
+                      "estado":  "ERROR",
+                      "fecha_inicio":  "2026-11-10T23:11:04.7262969",
+                      "fecha_fin":  "2026-11-10T23:12:06.2137712",
+                      "filas_origen":  null,
+                      "filas_aceptadas":  null,
+                      "filas_rechazadas":  null,
+                      "filas_dm":  null,
+                      "atenciones_dm":  null
+                  },
+                  {
+                      "modo":  "SNAPSHOT",
+                      "estado":  "ERROR",
+                      "fecha_inicio":  "2026-11-10T10:59:51.3604559",
+                      "fecha_fin":  "2026-11-10T14:49:37.2030086",
+                      "filas_origen":  7365200,
+                      "filas_aceptadas":  7365200,
+                      "filas_rechazadas":  0,
+                      "filas_dm":  null,
+                      "atenciones_dm":  null
+                  },
+                  {
+                      "modo":  "SNAPSHOT",
+                      "estado":  "EXITOSO",
+                      "fecha_inicio":  "2026-10-27T19:22:19.9381475",
+                      "fecha_fin":  "2026-10-27T19:23:09.8817345",
+                      "filas_origen":  20000,
+                      "filas_aceptadas":  20000,
+                      "filas_rechazadas":  0,
+                      "filas_dm":  1040007,
+                      "atenciones_dm":  10348222
+                  }
+              ]
+}

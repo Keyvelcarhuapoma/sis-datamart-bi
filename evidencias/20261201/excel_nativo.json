@@ -1,0 +1,46 @@
+﻿[
+    {
+        "errores":  [
+
+                    ],
+        "casos":  [
+
+                  ],
+        "hojas":  9,
+        "libro":  "01_Diagnostico_SIS.xlsx"
+    },
+    {
+        "errores":  [
+
+                    ],
+        "casos":  [
+
+                  ],
+        "hojas":  9,
+        "libro":  "02_Estrategias_SIS.xlsx"
+    },
+    {
+        "errores":  [
+
+                    ],
+        "casos":  [
+                      {
+                          "gratuito":  0.99293016838810588,
+                          "primer_nivel":  0.81309079944600837,
+                          "anio":  2018
+                      },
+                      {
+                          "gratuito":  0.99148692671026939,
+                          "primer_nivel":  0.79639901015445,
+                          "anio":  2019
+                      },
+                      {
+                          "gratuito":  0.76000539360339381,
+                          "primer_nivel":  0.72655468024748338,
+                          "anio":  2025
+                      }
+                  ],
+        "hojas":  5,
+        "libro":  "03_Balanced_Scorecard_SIS.xlsx"
+    }
+]

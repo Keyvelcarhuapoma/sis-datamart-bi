@@ -1,0 +1,291 @@
+﻿{
+    "capturado_utc":  "2026-12-01T19:49:55.8634022Z",
+    "metodo":  "Consulta DAX ejecutada contra el motor real de Power BI Desktop",
+    "base_sql":  "2026-12-01T18:57:14.5427524Z",
+    "anual":  [
+                  {
+                      "Dim_Tiempo[anio]":  2018,
+                      "[atenciones]":  9956107,
+                      "[primer_nivel]":  0.81309079944600837,
+                      "[gratuito]":  0.99293016838810588,
+                      "[fuera_lima]":  0.84244333653706216,
+                      "[ipress]":  8012,
+                      "[meses]":  4,
+                      "[nivel_no_informado]":  6.3779949331601191E-05,
+                      "[ubigeo_incompleto]":  0.00062383821306862214,
+                      "[referencia_retirada]":  null
+                  },
+                  {
+                      "Dim_Tiempo[anio]":  2019,
+                      "[atenciones]":  199223,
+                      "[primer_nivel]":  0.79639901015445,
+                      "[gratuito]":  0.99148692671026939,
+                      "[fuera_lima]":  0.88303559327989234,
+                      "[ipress]":  2917,
+                      "[meses]":  2,
+                      "[nivel_no_informado]":  1.0039001520908731E-05,
+                      "[ubigeo_incompleto]":  0.00016564352509499406,
+                      "[referencia_retirada]":  null
+                  },
+                  {
+                      "Dim_Tiempo[anio]":  2025,
+                      "[atenciones]":  192821,
+                      "[primer_nivel]":  0.72655468024748338,
+                      "[gratuito]":  0.76000539360339381,
+                      "[fuera_lima]":  0.75040581679381391,
+                      "[ipress]":  6733,
+                      "[meses]":  6,
+                      "[nivel_no_informado]":  0.00054973265360100821,
+                      "[ubigeo_incompleto]":  0,
+                      "[referencia_retirada]":  null
+                  },
+                  {
+                      "Dim_Tiempo[anio]":  2026,
+                      "[atenciones]":  113,
+                      "[primer_nivel]":  1,
+                      "[gratuito]":  1,
+                      "[fuera_lima]":  0.36283185840707965,
+                      "[ipress]":  5,
+                      "[meses]":  7,
+                      "[nivel_no_informado]":  0,
+                      "[ubigeo_incompleto]":  0,
+                      "[referencia_retirada]":  null
+                  }
+              ],
+    "limites":  {
+                    "[sin_datos]":  null,
+                    "[categoria_I1]":  1,
+                    "[H2_sin_base]":  null
+                },
+    "comprobaciones":  [
+                           {
+                               "obtenido":  9956107,
+                               "caso":  "2018/atenciones",
+                               "cumple":  true,
+                               "esperado":  9956107
+                           },
+                           {
+                               "obtenido":  0.81309079944600837,
+                               "caso":  "2018/primer_nivel",
+                               "cumple":  true,
+                               "esperado":  0.81309079944600837
+                           },
+                           {
+                               "obtenido":  0.99293016838810588,
+                               "caso":  "2018/gratuito",
+                               "cumple":  true,
+                               "esperado":  0.99293016838810588
+                           },
+                           {
+                               "obtenido":  0.84244333653706216,
+                               "caso":  "2018/fuera_lima",
+                               "cumple":  true,
+                               "esperado":  0.84244333653706216
+                           },
+                           {
+                               "obtenido":  8012,
+                               "caso":  "2018/ipress",
+                               "cumple":  true,
+                               "esperado":  8012
+                           },
+                           {
+                               "obtenido":  4,
+                               "caso":  "2018/meses",
+                               "cumple":  true,
+                               "esperado":  4
+                           },
+                           {
+                               "obtenido":  6.3779949331601191E-05,
+                               "caso":  "2018/nivel_no_informado",
+                               "cumple":  true,
+                               "esperado":  6.3779949331601191E-05
+                           },
+                           {
+                               "obtenido":  0.00062383821306862214,
+                               "caso":  "2018/ubigeo_incompleto",
+                               "cumple":  true,
+                               "esperado":  0.00062383821306862214
+                           },
+                           {
+                               "obtenido":  null,
+                               "caso":  "2018/meta_retirada",
+                               "cumple":  true,
+                               "esperado":  null
+                           },
+                           {
+                               "obtenido":  199223,
+                               "caso":  "2019/atenciones",
+                               "cumple":  true,
+                               "esperado":  199223
+                           },
+                           {
+                               "obtenido":  0.79639901015445,
+                               "caso":  "2019/primer_nivel",
+                               "cumple":  true,
+                               "esperado":  0.79639901015445
+                           },
+                           {
+                               "obtenido":  0.99148692671026939,
+                               "caso":  "2019/gratuito",
+                               "cumple":  true,
+                               "esperado":  0.99148692671026939
+                           },
+                           {
+                               "obtenido":  0.88303559327989234,
+                               "caso":  "2019/fuera_lima",
+                               "cumple":  true,
+                               "esperado":  0.88303559327989234
+                           },
+                           {
+                               "obtenido":  2917,
+                               "caso":  "2019/ipress",
+                               "cumple":  true,
+                               "esperado":  2917
+                           },
+                           {
+                               "obtenido":  2,
+                               "caso":  "2019/meses",
+                               "cumple":  true,
+                               "esperado":  2
+                           },
+                           {
+                               "obtenido":  1.0039001520908731E-05,
+                               "caso":  "2019/nivel_no_informado",
+                               "cumple":  true,
+                               "esperado":  1.0039001520908731E-05
+                           },
+                           {
+                               "obtenido":  0.00016564352509499406,
+                               "caso":  "2019/ubigeo_incompleto",
+                               "cumple":  true,
+                               "esperado":  0.00016564352509499406
+                           },
+                           {
+                               "obtenido":  null,
+                               "caso":  "2019/meta_retirada",
+                               "cumple":  true,
+                               "esperado":  null
+                           },
+                           {
+                               "obtenido":  192821,
+                               "caso":  "2025/atenciones",
+                               "cumple":  true,
+                               "esperado":  192821
+                           },
+                           {
+                               "obtenido":  0.72655468024748338,
+                               "caso":  "2025/primer_nivel",
+                               "cumple":  true,
+                               "esperado":  0.72655468024748338
+                           },
+                           {
+                               "obtenido":  0.76000539360339381,
+                               "caso":  "2025/gratuito",
+                               "cumple":  true,
+                               "esperado":  0.76000539360339381
+                           },
+                           {
+                               "obtenido":  0.75040581679381391,
+                               "caso":  "2025/fuera_lima",
+                               "cumple":  true,
+                               "esperado":  0.75040581679381391
+                           },
+                           {
+                               "obtenido":  6733,
+                               "caso":  "2025/ipress",
+                               "cumple":  true,
+                               "esperado":  6733
+                           },
+                           {
+                               "obtenido":  6,
+                               "caso":  "2025/meses",
+                               "cumple":  true,
+                               "esperado":  6
+                           },
+                           {
+                               "obtenido":  0.00054973265360100821,
+                               "caso":  "2025/nivel_no_informado",
+                               "cumple":  true,
+                               "esperado":  0.00054973265360100821
+                           },
+                           {
+                               "obtenido":  0,
+                               "caso":  "2025/ubigeo_incompleto",
+                               "cumple":  true,
+                               "esperado":  0
+                           },
+                           {
+                               "obtenido":  null,
+                               "caso":  "2025/meta_retirada",
+                               "cumple":  true,
+                               "esperado":  null
+                           },
+                           {
+                               "obtenido":  113,
+                               "caso":  "2026/atenciones",
+                               "cumple":  true,
+                               "esperado":  113
+                           },
+                           {
+                               "obtenido":  1,
+                               "caso":  "2026/primer_nivel",
+                               "cumple":  true,
+                               "esperado":  1
+                           },
+                           {
+                               "obtenido":  1,
+                               "caso":  "2026/gratuito",
+                               "cumple":  true,
+                               "esperado":  1
+                           },
+                           {
+                               "obtenido":  0.36283185840707965,
+                               "caso":  "2026/fuera_lima",
+                               "cumple":  true,
+                               "esperado":  0.36283185840707965
+                           },
+                           {
+                               "obtenido":  5,
+                               "caso":  "2026/ipress",
+                               "cumple":  true,
+                               "esperado":  5
+                           },
+                           {
+                               "obtenido":  7,
+                               "caso":  "2026/meses",
+                               "cumple":  true,
+                               "esperado":  7
+                           },
+                           {
+                               "obtenido":  0,
+                               "caso":  "2026/nivel_no_informado",
+                               "cumple":  true,
+                               "esperado":  0
+                           },
+                           {
+                               "obtenido":  0,
+                               "caso":  "2026/ubigeo_incompleto",
+                               "cumple":  true,
+                               "esperado":  0
+                           },
+                           {
+                               "obtenido":  null,
+                               "caso":  "2026/meta_retirada",
+                               "cumple":  true,
+                               "esperado":  null
+                           },
+                           {
+                               "caso":  "sin_datos_vacio",
+                               "cumple":  true
+                           },
+                           {
+                               "caso":  "subcategoria_I1_incluida",
+                               "cumple":  true
+                           },
+                           {
+                               "caso":  "H2_sin_base_vacio",
+                               "cumple":  true
+                           }
+                       ],
+    "completado":  true
+}

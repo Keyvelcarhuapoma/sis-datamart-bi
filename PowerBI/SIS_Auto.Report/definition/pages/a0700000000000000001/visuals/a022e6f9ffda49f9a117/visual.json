@@ -75,6 +75,13 @@
                   "Value": "'Segoe UI Semibold'"
                 }
               }
+            },
+            "displayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
             }
           }
         }
@@ -188,7 +195,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'card'"
+                  "Value": "'Atenciones registradas'"
                 }
               }
             }
@@ -208,7 +215,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'ATENCIONES PUBLICADAS'"
+                  "Value": "'Atenciones registradas'"
                 }
               }
             },
